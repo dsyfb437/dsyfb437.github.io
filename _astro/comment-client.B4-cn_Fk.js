@@ -1,0 +1,1 @@
+function e(e,t){let n=e.closest(`[data-comment-panel]`);return n?.addEventListener(`firefly:comments:activate`,t),n?.hidden||t(),()=>n?.removeEventListener(`firefly:comments:activate`,t)}export{e as t};

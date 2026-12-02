@@ -1,0 +1,1 @@
+import{t as e}from"./dist.BUJhvUfW.js";var t=class extends HTMLElement{connectedCallback(){e.bind(this,`[data-fancybox]`)}disconnectedCallback(){e.unbind(this)}};customElements.get(`aw-photos`)||customElements.define(`aw-photos`,t);
