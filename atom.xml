@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://azusaaa.com/</id>
-  <title type="text">azusaaa</title>
-  <subtitle type="text">一些乱七八糟的笔记</subtitle>
+  <title type="text">朝西的窗</title>
+  <subtitle type="text">晚一点再开灯。</subtitle>
   <updated>2026-11-16T00:00:00.000Z</updated>
   <author><name>azusaaa</name></author>
   <link rel="alternate" href="https://azusaaa.com/"/>
