@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>朝西的窗</title><description>晚一点再开灯。</description><link>https://azusaaa.com/</link><language>zh-CN</language><item><title>根号分治</title><link>https://azusaaa.com/posts/sqrt-decomposition/</link><guid isPermaLink="true">https://azusaaa.com/posts/sqrt-decomposition/</guid><pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;上紫纪念，水一篇&lt;/p&gt;
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/"><channel><title>朝西的窗</title><description>晚一点再开灯。</description><link>https://azusaaa.com/</link><language>zh-CN</language><dc:creator>朝雾杏沙</dc:creator><item><title>根号分治</title><link>https://azusaaa.com/posts/sqrt-decomposition/</link><guid isPermaLink="true">https://azusaaa.com/posts/sqrt-decomposition/</guid><pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;上紫纪念，水一篇&lt;/p&gt;
 &lt;div&gt;
 &lt;p&gt;&lt;img alt=&quot;Codeforces&quot; loading=&quot;lazy&quot; width=&quot;127&quot; height=&quot;20&quot; src=&quot;https://azusaaa.com/_astro/codeforces-dsyfb_437.DRoJj8bI_BCs1i.svg&quot; /&gt;&lt;/p&gt;
 &lt;/div&gt;
@@ -37,7 +37,7 @@
 &lt;p&gt;学习一下根号分治，核心是根据不同的数据规模选择不同的处理方式，使得每一类操作的总成本都可接受&lt;/p&gt;
 &lt;p&gt;小的情况直接暴力，大的情况则考虑数量少、出现次数少，或者专门预处理&lt;/p&gt;
 &lt;p&gt;先开个坑，&lt;/p&gt;
-&lt;p&gt;咕咕咕&lt;/p&gt;</content:encoded></item><item><title>数论笔记</title><link>https://azusaaa.com/posts/number-theory-note/</link><guid isPermaLink="true">https://azusaaa.com/posts/number-theory-note/</guid><description>来点数论...</description><pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;随便写点数论~&lt;/p&gt;
+&lt;p&gt;咕咕咕&lt;/p&gt;</content:encoded><dc:creator>朝雾杏沙</dc:creator></item><item><title>数论笔记</title><link>https://azusaaa.com/posts/number-theory-note/</link><guid isPermaLink="true">https://azusaaa.com/posts/number-theory-note/</guid><description>来点数论...</description><pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;随便写点数论~&lt;/p&gt;
 &lt;p&gt;数论基础略过&lt;/p&gt;
 &lt;h2&gt;二次剩余&lt;a href=&quot;https://azusaaa.com/posts/number-theory-note/#%E4%BA%8C%E6%AC%A1%E5%89%A9%E4%BD%99&quot;&gt;&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;对于 &lt;span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;a&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span&gt;&lt;/span&gt;&lt;span&gt;p&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;span&gt;&lt;/span&gt;&lt;span&gt;=&lt;/span&gt;&lt;span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;&lt;/span&gt;&lt;span&gt;1&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt; ，若存在整数 &lt;span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;&lt;/span&gt;&lt;span&gt;x&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt; 使得&lt;/p&gt;
@@ -53,7 +53,7 @@
 &lt;p&gt;然后 &lt;span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;&lt;/span&gt;&lt;span&gt;4&lt;/span&gt;&lt;span&gt;k&lt;/span&gt;&lt;span&gt;&lt;/span&gt;&lt;span&gt;+&lt;/span&gt;&lt;span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;&lt;/span&gt;&lt;span&gt;1&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt; 型的就用到一种 &lt;code&gt;Tonelli-Shanks&lt;/code&gt; 这个迭代逼近的算法，&lt;/p&gt;
 &lt;p&gt;em，查阅发现在算法竞赛中似乎 &lt;code&gt;Cipolla&lt;/code&gt; 用的更多？&lt;/p&gt;
 &lt;p&gt;合数模二次剩余似乎比较困难，约等于质因数分解这样子&lt;/p&gt;
-&lt;p&gt;咕咕咕&lt;/p&gt;</content:encoded></item><item><title>2026 CCPC 长春 游记</title><link>https://azusaaa.com/posts/2026-ccpc-changchun/</link><guid isPermaLink="true">https://azusaaa.com/posts/2026-ccpc-changchun/</guid><description>第一次ccpc qwq</description><pubDate>Mon, 19 Oct 2026 10:08:49 GMT</pubDate><content:encoded>&lt;p&gt;怎么只会写这种雷同的游记&lt;/p&gt;
+&lt;p&gt;咕咕咕&lt;/p&gt;</content:encoded><dc:creator>朝雾杏沙</dc:creator></item><item><title>2026 CCPC 长春 游记</title><link>https://azusaaa.com/posts/2026-ccpc-changchun/</link><guid isPermaLink="true">https://azusaaa.com/posts/2026-ccpc-changchun/</guid><description>第一次ccpc qwq</description><pubDate>Mon, 19 Oct 2026 10:08:49 GMT</pubDate><content:encoded>&lt;p&gt;怎么只会写这种雷同的游记&lt;/p&gt;
 &lt;p&gt;日落时分出发，em，忽然就是想写点东西了qwq&lt;/p&gt;
 &lt;p&gt;毕竟第一次ccpc啦&lt;/p&gt;
 &lt;h2&gt;Day ?&lt;a href=&quot;https://azusaaa.com/posts/2026-ccpc-changchun/#day-&quot;&gt;&lt;/a&gt;&lt;/h2&gt;
@@ -101,7 +101,7 @@
 &lt;p&gt;果然还是太依赖榜单了，自己开题的能力不足捏&lt;/p&gt;
 &lt;p&gt;赛后似乎发现隔壁西安有点爆（&lt;/p&gt;
 &lt;p&gt;长春似乎算是符合预期（？），和俊杰的前瞻偏差不算很大&lt;/p&gt;
-&lt;p&gt;南京加油捏&lt;/p&gt;</content:encoded></item><item><title>第二十四届电子科技大学 ACM-ICPC 程序设计竞赛 初赛游记</title><link>https://azusaaa.com/posts/uestc-acm-icpc-24th-preliminary/</link><guid isPermaLink="true">https://azusaaa.com/posts/uestc-acm-icpc-24th-preliminary/</guid><description>第一次校赛qwq</description><pubDate>Sat, 28 Mar 2026 14:18:59 GMT</pubDate><content:encoded>&lt;p&gt;&lt;img alt=&quot;最终结果&quot; loading=&quot;lazy&quot; width=&quot;2531&quot; height=&quot;185&quot; src=&quot;https://azusaaa.com/_astro/24th-pre-final_results.DKzObb3A_Z2aU47v.webp&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;南京加油捏&lt;/p&gt;</content:encoded><dc:creator>朝雾杏沙</dc:creator></item><item><title>第二十四届电子科技大学 ACM-ICPC 程序设计竞赛 初赛游记</title><link>https://azusaaa.com/posts/uestc-acm-icpc-24th-preliminary/</link><guid isPermaLink="true">https://azusaaa.com/posts/uestc-acm-icpc-24th-preliminary/</guid><description>第一次校赛qwq</description><pubDate>Sat, 28 Mar 2026 14:18:59 GMT</pubDate><content:encoded>&lt;p&gt;&lt;img alt=&quot;最终结果&quot; loading=&quot;lazy&quot; width=&quot;2531&quot; height=&quot;185&quot; src=&quot;https://azusaaa.com/_astro/24th-pre-final_results.DKzObb3A_Z2aU47v.webp&quot; /&gt;&lt;/p&gt;
 &lt;p&gt;rank 50 ，solo 还可以喵，太久没打了，也不会评价难度，就按开题顺序水水&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;几乎打满 awa&lt;/p&gt;
@@ -165,7 +165,7 @@ J 是个最短路重叠问题。然后 A 也看了一眼。然后文件建好了
 &lt;p&gt;&lt;code&gt;20:32&lt;/code&gt; 终于 AC 了，然后发现已经封榜了，也只剩不到 30min 了。看了 M 其实有思路可以二分那个环，但赛时确实没有时间了。。&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;12h 超长初赛。还是有很多不足吧，感觉考了很多图论的知识都不会（只知道概念不会实现），然后快速幂也只会搬板子。赛时也没有很好的发挥，一直是跟着榜在做题，有些题都没仔细思考。&lt;/p&gt;
-&lt;p&gt;应该是能进决赛吧。希望一周后线下能有更好的表现吧。&lt;/p&gt;</content:encoded></item><item><title>Hexo 博客搭建教程</title><link>https://azusaaa.com/posts/hexo-blog-tutorial/</link><guid isPermaLink="true">https://azusaaa.com/posts/hexo-blog-tutorial/</guid><description>从零开始的个人博客搭建！</description><pubDate>Wed, 18 Feb 2026 14:51:27 GMT</pubDate><content:encoded>&lt;p&gt;upd 2026-10-28 : 现在已经在用 Astro 了，回头看之前写的这个为啥这么羞耻，还是公开了算了（&lt;/p&gt;
+&lt;p&gt;应该是能进决赛吧。希望一周后线下能有更好的表现吧。&lt;/p&gt;</content:encoded><dc:creator>朝雾杏沙</dc:creator></item><item><title>Hexo 博客搭建教程</title><link>https://azusaaa.com/posts/hexo-blog-tutorial/</link><guid isPermaLink="true">https://azusaaa.com/posts/hexo-blog-tutorial/</guid><description>从零开始的个人博客搭建！</description><pubDate>Wed, 18 Feb 2026 14:51:27 GMT</pubDate><content:encoded>&lt;p&gt;upd 2026-10-28 : 现在已经在用 Astro 了，回头看之前写的这个为啥这么羞耻，还是公开了算了（&lt;/p&gt;
 &lt;h2&gt;前言&lt;a href=&quot;https://azusaaa.com/posts/hexo-blog-tutorial/#%E5%89%8D%E8%A8%80&quot;&gt;&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;这个博客起源于2020年暑假发现的 &lt;a href=&quot;https://open.gridea.dev/&quot;&gt;Gridea&lt;/a&gt; ，然后这个其实当时也是比较新的软件（RT&lt;/p&gt;
 &lt;p&gt;&lt;img alt=&quot;Gridea官网的图&quot; loading=&quot;lazy&quot; width=&quot;2104&quot; height=&quot;1408&quot; src=&quot;https://azusaaa.com/_astro/gridea.CKehGs5m_pEFjb.webp&quot; /&gt;&lt;/p&gt;
@@ -315,4 +315,4 @@ J 是个最短路重叠问题。然后 A 也看了一眼。然后文件建好了
 &lt;li&gt;
 &lt;p&gt;此时，再执行一次 &lt;code&gt;hexo g -d&lt;/code&gt; 等待一会后刷新页面，即可看到你的评论系统啦~&lt;/p&gt;
 &lt;/li&gt;
-&lt;/ul&gt;</content:encoded></item></channel></rss>
+&lt;/ul&gt;</content:encoded><dc:creator>朝雾杏沙</dc:creator></item></channel></rss>

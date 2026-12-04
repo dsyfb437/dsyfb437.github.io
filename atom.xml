@@ -4,7 +4,7 @@
   <title type="text">朝西的窗</title>
   <subtitle type="text">晚一点再开灯。</subtitle>
   <updated>2026-11-16T00:00:00.000Z</updated>
-  <author><name>azusaaa</name></author>
+  <author><name>朝雾杏沙</name></author>
   <link rel="alternate" href="https://azusaaa.com/"/>
   <link rel="self" href="https://azusaaa.com/atom.xml"/>
   <generator>Astro</generator>
@@ -13,7 +13,7 @@
       <title type="text">根号分治</title>
       <published>2026-11-16T00:00:00.000Z</published>
       <updated>2026-11-16T00:00:00.000Z</updated>
-      <author><name>azusaaa</name></author>
+      <author><name>朝雾杏沙</name></author>
       <link rel="alternate" href="https://azusaaa.com/posts/sqrt-decomposition/"/>
       <summary type="text"></summary>
       <content type="html"><![CDATA[<p>上紫纪念，水一篇</p>
@@ -62,7 +62,7 @@
       <title type="text">数论笔记</title>
       <published>2026-11-13T00:00:00.000Z</published>
       <updated>2026-11-13T00:00:00.000Z</updated>
-      <author><name>azusaaa</name></author>
+      <author><name>朝雾杏沙</name></author>
       <link rel="alternate" href="https://azusaaa.com/posts/number-theory-note/"/>
       <summary type="text">来点数论...</summary>
       <content type="html"><![CDATA[<p>随便写点数论~</p>
@@ -88,7 +88,7 @@
       <title type="text">2026 CCPC 长春 游记</title>
       <published>2026-10-19T10:08:49.000Z</published>
       <updated>2026-10-19T10:08:49.000Z</updated>
-      <author><name>azusaaa</name></author>
+      <author><name>朝雾杏沙</name></author>
       <link rel="alternate" href="https://azusaaa.com/posts/2026-ccpc-changchun/"/>
       <summary type="text">第一次ccpc qwq</summary>
       <content type="html"><![CDATA[<p>怎么只会写这种雷同的游记</p>
@@ -146,7 +146,7 @@
       <title type="text">第二十四届电子科技大学 ACM-ICPC 程序设计竞赛 初赛游记</title>
       <published>2026-03-28T14:18:59.000Z</published>
       <updated>2026-03-28T14:18:59.000Z</updated>
-      <author><name>azusaaa</name></author>
+      <author><name>朝雾杏沙</name></author>
       <link rel="alternate" href="https://azusaaa.com/posts/uestc-acm-icpc-24th-preliminary/"/>
       <summary type="text">第一次校赛qwq</summary>
       <content type="html"><![CDATA[<p><img alt="最终结果" loading="lazy" width="2531" height="185" src="https://azusaaa.com/_astro/24th-pre-final_results.DKzObb3A_Z2aU47v.webp" /></p>
@@ -220,7 +220,7 @@ J 是个最短路重叠问题。然后 A 也看了一眼。然后文件建好了
       <title type="text">Hexo 博客搭建教程</title>
       <published>2026-02-18T14:51:27.000Z</published>
       <updated>2026-02-18T14:51:27.000Z</updated>
-      <author><name>azusaaa</name></author>
+      <author><name>朝雾杏沙</name></author>
       <link rel="alternate" href="https://azusaaa.com/posts/hexo-blog-tutorial/"/>
       <summary type="text">从零开始的个人博客搭建！</summary>
       <content type="html"><![CDATA[<p>upd 2026-10-28 : 现在已经在用 Astro 了，回头看之前写的这个为啥这么羞耻，还是公开了算了（</p>
