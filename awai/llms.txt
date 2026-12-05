@@ -1,0 +1,23 @@
+# Awai
+
+用 Markdown 和 MDX 写作。
+
+## 文章
+
+- [Markdown 排版](https://azusaaa.com/awai/posts/markdown/)
+- [Markdown 扩展写法](https://azusaaa.com/awai/posts/markdown-extensions/)
+- [用 RSS 订阅一个博客](https://azusaaa.com/awai/posts/rss-reader/)
+- [给静态博客加上评论区](https://azusaaa.com/awai/posts/comments/)
+
+## 栏目
+
+- [主题文档](https://azusaaa.com/awai/guide/)
+- [关于本站](https://azusaaa.com/awai/about/)
+- [项目](https://azusaaa.com/awai/projects/)
+- [动态](https://azusaaa.com/awai/dynamic/)
+- [相册](https://azusaaa.com/awai/gallery/)
+- [番组计划](https://azusaaa.com/awai/bangumi/)
+- [友链](https://azusaaa.com/awai/friends/)
+- [书签](https://azusaaa.com/awai/booknav/)
+- [留言](https://azusaaa.com/awai/guestbook/)
+- [支持](https://azusaaa.com/awai/sponsor/)

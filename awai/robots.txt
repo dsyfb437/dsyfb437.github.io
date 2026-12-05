@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://azusaaa.com/awai/sitemap-index.xml

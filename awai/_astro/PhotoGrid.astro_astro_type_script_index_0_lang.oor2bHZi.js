@@ -1,0 +1,1 @@
+import{t as e}from"./post-images.DOQop0ix.js";var t=class extends HTMLElement{clean;connectedCallback(){this.clean=e(this)}disconnectedCallback(){this.clean?.()}};customElements.get(`aw-photo-grid`)||customElements.define(`aw-photo-grid`,t);

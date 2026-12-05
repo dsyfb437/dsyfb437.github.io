@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://azusaaa.com/awai/</id>
+  <title type="text">Awai</title>
+  <subtitle type="text">用 Markdown 和 MDX 写作。</subtitle>
+  <updated>2026-12-05T00:00:00.000Z</updated>
+  <author><name>Awai</name></author>
+  <link rel="alternate" href="https://azusaaa.com/awai/"/>
+  <link rel="self" href="https://azusaaa.com/awai/atom.xml"/>
+  <generator>Astro</generator>
+    <entry>
+      <id>https://azusaaa.com/awai/posts/markdown/</id>
+      <title type="text">Markdown 排版</title>
+      <published>2026-12-05T00:00:00.000Z</published>
+      <updated>2026-12-05T00:00:00.000Z</updated>
+      <author><name>Awai</name></author>
+      <link rel="alternate" href="https://azusaaa.com/awai/posts/markdown/"/>
+      <summary type="text">从一段引用到一张插图，对照 Markdown 源码看排版。</summary>
+      <content type="html"><![CDATA[<h2>段落和引用<a href="https://azusaaa.com/awai/posts/markdown/#%E6%AE%B5%E8%90%BD%E5%92%8C%E5%BC%95%E7%94%A8"></a></h2>
+<p>段落之间空一行。用 <code>**文字**</code> 表示<strong>强调</strong>，用 <code>~~文字~~</code> 划去删掉的词。引用在行首加 <code>&gt;</code>。</p>
+<blockquote><p>月色入户，欣然起行。</p></blockquote>
+<p>苏轼《记承天寺夜游》。<a href="https://zh.wikisource.org/wiki/%E8%A8%98%E6%89%BF%E5%A4%A9%E5%AF%BA%E5%A4%9C%E9%81%8A">原文</a></p>
+<h3>小节链接<a href="https://azusaaa.com/awai/posts/markdown/#%E5%B0%8F%E8%8A%82%E9%93%BE%E6%8E%A5"></a></h3>
+<p>二级、三级标题会出现在本文目录里。点标题旁的井号可以复制这一节的地址，在另一篇文章里也能直接链接到<a href="https://azusaaa.com/awai/posts/markdown/#%E8%A1%A8%E6%A0%BC">下面的表格</a>。</p>
+<h2>列表<a href="https://azusaaa.com/awai/posts/markdown/#%E5%88%97%E8%A1%A8"></a></h2>
+<div><figure><figcaption><span>MARKDOWN</span></figcaption><pre><code><div><div><div>1</div></div><div><span>1.</span><span> 新建一篇文章。</span></div></div><div><div><div>2</div></div><div><span>2.</span><span> 写好标题和正文。</span></div></div><div><div><div>3</div></div><div><span><span>   </span></span><span>-</span><span> 图片放在文章旁边。</span></div></div><div><div><div>4</div></div><div><span><span>   </span></span><span>-</span><span> 较长的段落按小节分开。</span></div></div></code></pre><div><div></div><div></div></div></figure></div>
+<ol>
+<li>新建一篇文章。</li>
+<li>写好标题和正文。
+<ul>
+<li>图片放在文章旁边。</li>
+<li>较长的段落按小节分开。</li>
+</ul>
+</li>
+</ol>
+<h2>表格<a href="https://azusaaa.com/awai/posts/markdown/#%E8%A1%A8%E6%A0%BC"></a></h2>
+<div><figure><figcaption><span>MARKDOWN</span></figcaption><pre><code><div><div><div>1</div></div><div><span>| 格式 | 文件扩展名 |</span></div></div><div><div><div>2</div></div><div><span>| --- | --- |</span></div></div><div><div><div>3</div></div><div><span>| 普通文章 | </span><span>`</span><span>.md</span><span>`</span><span> |</span></div></div><div><div><div>4</div></div><div><span>| 带组件的文章 | </span><span>`</span><span>.mdx</span><span>`</span><span> |</span></div></div></code></pre><div><div></div><div></div></div></figure></div>
+<div>
+
+<table><thead><tr><th>格式</th><th>文件扩展名</th></tr></thead><tbody><tr><td>普通文章</td><td><code>.md</code></td></tr><tr><td>带组件的文章</td><td><code>.mdx</code></td></tr></tbody></table></div>
+<h2>插图和封面<a href="https://azusaaa.com/awai/posts/markdown/#%E6%8F%92%E5%9B%BE%E5%92%8C%E5%B0%81%E9%9D%A2"></a></h2>
+<p>这里的图片就放在文章旁边的 <code>images/</code> 目录。方括号里写的是图片内容，点图可以看大图。</p>
+<div><figure><figcaption><span>MARKDOWN</span></figcaption><pre><code><div><div><div>1</div></div><div><span>![</span><span>雨后街角，三个窗户亮着灯</span><span>]</span><span>(</span><span>./images/street.webp</span><span>)</span></div></div></code></pre><div><div></div><div></div></div></figure></div>
+<p><img alt="雨后街角，三个窗户亮着灯" loading="lazy" width="1200" height="800" src="https://azusaaa.com/awai/_astro/street.kZ3tAG-Y_ZvYvMB.webp" /></p>
+<p>首页封面单独在文章开头指定。下面这张图放在 <code>public/media/</code> 里。</p>
+<div><figure><figcaption><span>YAML</span></figcaption><pre><code><div><div><div>1</div></div><div><span>image</span><span>: </span><span>/media/evening.webp</span></div></div><div><div><div>2</div></div><div><span>imageAlt</span><span>: </span><span>雨后街角亮着灯的窗</span></div></div></code></pre><div><div></div><div></div></div></figure></div>
+<h2>公式<a href="https://azusaaa.com/awai/posts/markdown/#%E5%85%AC%E5%BC%8F"></a></h2>
+<p>把 LaTeX 放在两个 <code>$</code> 之间，公式会排在行内，例如 <code>$\pi r^2$</code> 写成 <span><span><span><span></span><span>π</span><span><span>r</span><span><span><span><span><span><span></span><span><span>2</span></span></span></span></span></span></span></span></span></span></span>。单独占一行时，上下各写一行 <code>$$</code>。</p>
+<div><figure><figcaption><span>LATEX</span></figcaption><pre><code><div><div><div>1</div></div><div><span>$$</span></div></div><div><div><div>2</div></div><div><span>A = </span><span>\</span><span>pi</span><span> r^</span><span>2</span></div></div><div><div><div>3</div></div><div><span>$$</span></div></div></code></pre><div><div></div><div></div></div></figure></div>
+<span><span><span><span><span></span><span>A</span><span></span><span>=</span><span></span></span><span><span></span><span>π</span><span><span>r</span><span><span><span><span><span><span></span><span><span>2</span></span></span></span></span></span></span></span></span></span></span></span>]]></content>
+    </entry>
+    <entry>
+      <id>https://azusaaa.com/awai/posts/markdown-extensions/</id>
+      <title type="text">Markdown 扩展写法</title>
+      <published>2026-12-04T00:00:00.000Z</published>
+      <updated>2026-12-05T00:00:00.000Z</updated>
+      <author><name>Awai</name></author>
+      <link rel="alternate" href="https://azusaaa.com/awai/posts/markdown-extensions/"/>
+      <summary type="text">在文章里写提示框、高亮一行代码，或用 MDX 嵌入组件。</summary>
+      <content type="html"><![CDATA[<h2>提示框<a href="https://azusaaa.com/awai/posts/markdown-extensions/#%E6%8F%90%E7%A4%BA%E6%A1%86"></a></h2>
+<div><figure><figcaption><span>MARKDOWN</span></figcaption><pre><code><div><div><div>1</div></div><div><span><span>:::note</span><span>[</span></span><span>图片路径</span><span>]</span></div></div><div><div><div>2</div></div><div><span>`</span><span>./images/</span><span>`</span><span> 从当前文章所在的目录算起。</span></div></div><div><div><div>3</div></div><div><span>:::</span></div></div></code></pre><div><div></div><div></div></div></figure></div>
+<div><div><span></span><span>图片路径</span></div><div><p><code>./images/</code> 从当前文章所在的目录算起。</p></div></div>
+<div><div><span></span><span>复制小节链接</span></div><div><p>点击小节标题旁的井号，就可以把这一段发给别人。</p></div></div>
+<h2>高亮一行代码<a href="https://azusaaa.com/awai/posts/markdown-extensions/#%E9%AB%98%E4%BA%AE%E4%B8%80%E8%A1%8C%E4%BB%A3%E7%A0%81"></a></h2>
+<p>在代码围栏开头写 <code>css title="article.css" {3}</code>。语言名决定语法高亮，文件名会出现在代码块顶部，花括号里的数字是要标出的行号。</p>
+<div><figure><figcaption><span>article.css</span></figcaption><pre><code><div><div><div>1</div></div><div><span>article</span><span> {</span></div></div><div><div><div>2</div></div><div><span><span>  </span></span><span>max-width: </span><span>65</span><span>ch</span><span>;</span></div></div><div><div><div>3</div></div><div><span><span><span>  </span></span><span>line-height: </span></span><span>1.75</span><span>;</span></div></div><div><div><div>4</div></div><div><span><span>  </span></span><span>margin-inline: </span><span>auto</span><span>;</span></div></div><div><div><div>5</div></div><div><span>}</span></div></div></code></pre><div><div></div><div></div></div></figure></div>
+<h2>长代码折叠<a href="https://azusaaa.com/awai/posts/markdown-extensions/#%E9%95%BF%E4%BB%A3%E7%A0%81%E6%8A%98%E5%8F%A0"></a></h2>
+<p>默认从 15 行开始折叠，先显示前 8 行。展开下面的样式可以看到图注部分。复制按钮会复制整段代码。</p>
+<div><figure><figcaption><span>figure.css</span></figcaption><pre><code><div><div><div>1</div></div><div><span>figure</span><span> {</span></div></div><div><div><div>2</div></div><div><span><span>  </span></span><span>max-width: </span><span>42</span><span>rem</span><span>;</span></div></div><div><div><div>3</div></div><div><span><span>  </span></span><span>margin: </span><span>2</span><span>rem</span><span> </span><span>auto</span><span>;</span></div></div><div><div><div>4</div></div><div><span>}</span></div></div><div><div><div>5</div></div><div>
+</div></div><div><div><div>6</div></div><div><span>figure</span><span> </span><span>img</span><span> {</span></div></div><div><div><div>7</div></div><div><span><span>  </span></span><span>display: </span><span>block</span><span>;</span></div></div><div><div><div>8</div></div><div><span><span>  </span></span><span>width: </span><span>100</span><span>%</span><span>;</span></div></div><div><div><div></div></div><div><span></span><span></span><span>展开 10 行代码</span><span>收起代码</span></div></div><div><div><div>9</div></div><div><span><span>  </span></span><span>height: </span><span>auto</span><span>;</span></div></div><div><div><div>10</div></div><div><span><span>  </span></span><span>border-radius: </span><span>0.5</span><span>rem</span><span>;</span></div></div><div><div><div>11</div></div><div><span>}</span></div></div><div><div><div>12</div></div><div>
+</div></div><div><div><div>13</div></div><div><span>figcaption</span><span> {</span></div></div><div><div><div>14</div></div><div><span><span>  </span></span><span>margin-top: </span><span>0.5</span><span>rem</span><span>;</span></div></div><div><div><div>15</div></div><div><span><span>  </span></span><span>font-size: </span><span>0.875</span><span>rem</span><span>;</span></div></div><div><div><div>16</div></div><div><span><span>  </span></span><span>line-height: </span><span>1.5</span><span>;</span></div></div><div><div><div>17</div></div><div><span><span>  </span></span><span>text-align: </span><span>center</span><span>;</span></div></div><div><div><div>18</div></div><div><span>}</span></div></div></code></pre><div><div></div><div></div></div></figure></div>
+<p>要让某个代码块一直展开，在语言名后加 <code>nocollapse</code>。全站的行数和配色在 <code>site/code.ts</code>。</p>
+<h2>在 MDX 中使用组件<a href="https://azusaaa.com/awai/posts/markdown-extensions/#%E5%9C%A8-mdx-%E4%B8%AD%E4%BD%BF%E7%94%A8%E7%BB%84%E4%BB%B6"></a></h2>
+<p>把文章保存为 <code>.mdx</code>，在开头引入组件，就可以在正文中使用它。下面是同一段引文的三种字号。</p>
+预览字号<div><span>字号</span><div><span>小号</span><span>标准</span><span>大号</span></div></div><div>庭下如积水空明，水中藻荇交横，盖竹柏影也。</div>
+<p>苏轼《记承天寺夜游》。<a href="https://zh.wikisource.org/wiki/%E8%A8%98%E6%89%BF%E5%A4%A9%E5%AF%BA%E5%A4%9C%E9%81%8A">原文</a></p>
+<div><figure><figcaption><span>MDX</span></figcaption><pre><code><div><div><div>1</div></div><div><span>import</span><span> </span><span>ReadingPreview</span><span> </span><span>from</span><span> </span><span>'~/components/examples/ReadingPreview.astro'</span><span>;</span></div></div><div><div><div>2</div></div><div>
+</div></div><div><div><div>3</div></div><div><span>&lt;</span><span>ReadingPreview</span><span>&gt;在这里写要试读的文字。&lt;/</span><span>ReadingPreview</span><span>&gt;</span></div></div></code></pre><div><div></div><div></div></div></figure></div>]]></content>
+    </entry>
+    <entry>
+      <id>https://azusaaa.com/awai/posts/rss-reader/</id>
+      <title type="text">用 RSS 订阅一个博客</title>
+      <published>2026-12-03T00:00:00.000Z</published>
+      <updated>2026-12-03T00:00:00.000Z</updated>
+      <author><name>Awai</name></author>
+      <link rel="alternate" href="https://azusaaa.com/awai/posts/rss-reader/"/>
+      <summary type="text">把喜欢的博客放进同一个阅读器，新文章就会按时间排在一起。</summary>
+      <content type="html"><![CDATA[<p>博客页脚那个带两道弧线的小图标，一般就是 RSS。它指向一份给阅读器看的文章列表。订阅几个博客以后，打开阅读器就能一起看它们最近发了什么。</p>
+<h2>添加订阅地址<a href="https://azusaaa.com/awai/posts/rss-reader/#%E6%B7%BB%E5%8A%A0%E8%AE%A2%E9%98%85%E5%9C%B0%E5%9D%80"></a></h2>
+<p>在阅读器里选「添加订阅」，粘贴博客的订阅地址。有些阅读器也认识首页地址，会自己找到页面里的订阅源。</p>
+<p>本站提供 RSS 和 Atom，两份收录的是同一批文章。选其中一个就够了。<a href="https://azusaaa.com/awai/rss.xml">RSS 订阅源</a> · <a href="https://azusaaa.com/awai/atom.xml">Atom 订阅源</a></p>
+<p>在浏览器里直接打开订阅源，看到一页 XML 是正常的。复制地址栏里的网址，在阅读器里点添加即可。本地预览地址只能供能访问这台机器的阅读器使用。</p>
+<h2>在阅读器里看什么<a href="https://azusaaa.com/awai/posts/rss-reader/#%E5%9C%A8%E9%98%85%E8%AF%BB%E5%99%A8%E9%87%8C%E7%9C%8B%E4%BB%80%E4%B9%88"></a></h2>
+<p>有的博客只给摘要，有的会把整篇文章放进订阅源。这个主题默认提供公开文章的全文。遇到想放大的图片，或者想留一句评论，点文章标题就能回到原站。</p>
+<p>阅读器会定期来取更新，每个阅读器的刷新间隔可以不同。RSS 和 Atom 的格式说明见 <a href="https://www.rssboard.org/rss-specification">RSS 2.0</a> 和 <a href="https://www.rfc-editor.org/rfc/rfc4287.html">RFC 4287</a>。</p>]]></content>
+    </entry>
+    <entry>
+      <id>https://azusaaa.com/awai/posts/comments/</id>
+      <title type="text">给静态博客加上评论区</title>
+      <published>2026-12-02T00:00:00.000Z</published>
+      <updated>2026-12-02T00:00:00.000Z</updated>
+      <author><name>Awai</name></author>
+      <link rel="alternate" href="https://azusaaa.com/awai/posts/comments/"/>
+      <summary type="text">把评论存进 GitHub Discussions，或接到自己的 Twikoo 服务。</summary>
+      <content type="html"><![CDATA[<p>静态站点可以只托管 HTML，评论由单独的服务保存。这个主题已经接好了两种评论组件，选好服务后只需填写 <code>site/services.ts</code>。</p>
+<h2>用 Giscus 连接 GitHub Discussions<a href="https://azusaaa.com/awai/posts/comments/#%E7%94%A8-giscus-%E8%BF%9E%E6%8E%A5-github-discussions"></a></h2>
+<p>先在准备存评论的公开仓库里启用 Discussions，安装 giscus 应用并授权这个仓库。在配置页选中仓库和讨论分类后，页面会生成一段脚本。<a href="https://giscus.app/zh-CN">Giscus 配置页</a></p>
+<p>把脚本里这四个值抄到主题配置中。</p>
+<div>
+
+<table><thead><tr><th>脚本属性</th><th><code>site/services.ts</code> 里的字段</th></tr></thead><tbody><tr><td><code>data-repo</code></td><td><code>giscus.repo</code></td></tr><tr><td><code>data-repo-id</code></td><td><code>giscus.repoId</code></td></tr><tr><td><code>data-category</code></td><td><code>giscus.category</code></td></tr><tr><td><code>data-category-id</code></td><td><code>giscus.categoryId</code></td></tr></tbody></table></div>
+<p>重新构建并部署。读者登录 GitHub 后就可以留言，你也可以在 Discussions 里回复。</p>
+<h2>使用 Twikoo<a href="https://azusaaa.com/awai/posts/comments/#%E4%BD%BF%E7%94%A8-twikoo"></a></h2>
+<p>如果已经部署了 Twikoo，把环境 ID 或服务地址填入 <code>twikoo.envId</code>。首次部署可以按官方文档选一个后端。<a href="https://twikoo.js.org/">Twikoo 文档</a></p>
+<p>两种服务都配置时，文章下方会出现切换标签。演示站默认的留言保存在当前浏览器，接入服务后，读者才会看到彼此的留言。</p>
+<h2>关闭单篇评论<a href="https://azusaaa.com/awai/posts/comments/#%E5%85%B3%E9%97%AD%E5%8D%95%E7%AF%87%E8%AF%84%E8%AE%BA"></a></h2>
+<p>在文章开头的两行 <code>---</code> 之间加上 <code>comment: false</code>，这篇文章下方的评论区就会关闭。其他文章可以继续收留言。</p>]]></content>
+    </entry>
+    <entry>
+      <id>https://azusaaa.com/awai/posts/sealed/</id>
+      <title type="text">给文章加口令</title>
+      <published>2026-12-01T00:00:00.000Z</published>
+      <updated>2026-12-01T00:00:00.000Z</updated>
+      <author><name>Awai</name></author>
+      <link rel="alternate" href="https://azusaaa.com/awai/posts/sealed/"/>
+      <summary type="text">读者仍能看到标题和摘要，输入口令后才能展开正文。</summary>
+      <content type="html"><![CDATA[这篇文章受密码保护。]]></content>
+    </entry>
+</feed>
