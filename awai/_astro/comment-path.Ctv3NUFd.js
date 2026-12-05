@@ -1,1 +1,0 @@
-function e(){let e=location.pathname.replace(/\/$/,``);if(!e.endsWith(`/dynamic/comments`))return;let t=e.slice(0,-8),n=new URLSearchParams(location.search).get(`path`)??``,r=n.slice(9).replace(/\/$/,``);if(n.startsWith(`/dynamic/`)&&/^[\p{L}\p{N}_-]+$/u.test(r))return t+r+`/`}export{e as t};
