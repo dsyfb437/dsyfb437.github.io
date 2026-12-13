@@ -101,7 +101,7 @@
 &lt;p&gt;果然还是太依赖榜单了，自己开题的能力不足捏&lt;/p&gt;
 &lt;p&gt;赛后似乎发现隔壁西安有点爆（&lt;/p&gt;
 &lt;p&gt;长春似乎算是符合预期（？），和俊杰的前瞻偏差不算很大&lt;/p&gt;
-&lt;p&gt;南京加油捏&lt;/p&gt;</content:encoded><dc:creator>朝雾杏沙</dc:creator></item><item><title>第二十四届电子科技大学 ACM-ICPC 程序设计竞赛 初赛游记</title><link>https://azusaaa.com/posts/uestc-acm-icpc-24th-preliminary/</link><guid isPermaLink="true">https://azusaaa.com/posts/uestc-acm-icpc-24th-preliminary/</guid><description>第一次校赛qwq</description><pubDate>Sat, 28 Mar 2026 14:18:59 GMT</pubDate><content:encoded>&lt;p&gt;&lt;img alt=&quot;最终结果&quot; loading=&quot;lazy&quot; width=&quot;2531&quot; height=&quot;185&quot; src=&quot;https://azusaaa.com/_astro/24th-pre-final_results.DKzObb3A_Z2aU47v.webp&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;南京加油捏&lt;/p&gt;</content:encoded><dc:creator>朝雾杏沙</dc:creator></item><item><title>第二十四届电子科技大学 ACM-ICPC 程序设计竞赛 初赛游记</title><link>https://azusaaa.com/posts/uestc-acm-icpc-24th-preliminary/</link><guid isPermaLink="true">https://azusaaa.com/posts/uestc-acm-icpc-24th-preliminary/</guid><description>第一次校赛qwq</description><pubDate>Sat, 28 Mar 2026 14:18:59 GMT</pubDate><content:encoded>&lt;figure&gt;&lt;img alt=&quot;最终结果&quot; loading=&quot;lazy&quot; width=&quot;2531&quot; height=&quot;185&quot; src=&quot;https://azusaaa.com/_astro/24th-pre-final_results.DKzObb3A_Z2aU47v.webp&quot; /&gt;&lt;figcaption&gt;最终结果&lt;/figcaption&gt;&lt;/figure&gt;
 &lt;p&gt;rank 50 ，solo 还可以喵，太久没打了，也不会评价难度，就按开题顺序水水&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;几乎打满 awa&lt;/p&gt;
@@ -168,11 +168,11 @@ J 是个最短路重叠问题。然后 A 也看了一眼。然后文件建好了
 &lt;p&gt;应该是能进决赛吧。希望一周后线下能有更好的表现吧。&lt;/p&gt;</content:encoded><dc:creator>朝雾杏沙</dc:creator></item><item><title>Hexo 博客搭建教程</title><link>https://azusaaa.com/posts/hexo-blog-tutorial/</link><guid isPermaLink="true">https://azusaaa.com/posts/hexo-blog-tutorial/</guid><description>从零开始的个人博客搭建！</description><pubDate>Wed, 18 Feb 2026 14:51:27 GMT</pubDate><content:encoded>&lt;p&gt;upd 2026-10-28 : 现在已经在用 Astro 了，回头看之前写的这个为啥这么羞耻，还是公开了算了（&lt;/p&gt;
 &lt;h2&gt;前言&lt;a href=&quot;https://azusaaa.com/posts/hexo-blog-tutorial/#%E5%89%8D%E8%A8%80&quot;&gt;&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;这个博客起源于2020年暑假发现的 &lt;a href=&quot;https://open.gridea.dev/&quot;&gt;Gridea&lt;/a&gt; ，然后这个其实当时也是比较新的软件（RT&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;Gridea官网的图&quot; loading=&quot;lazy&quot; width=&quot;2104&quot; height=&quot;1408&quot; src=&quot;https://azusaaa.com/_astro/gridea.CKehGs5m_pEFjb.webp&quot; /&gt;&lt;/p&gt;
+&lt;figure&gt;&lt;img alt=&quot;Gridea官网的图&quot; loading=&quot;lazy&quot; width=&quot;2104&quot; height=&quot;1408&quot; src=&quot;https://azusaaa.com/_astro/gridea.CKehGs5m_pEFjb.webp&quot; /&gt;&lt;figcaption&gt;Gridea官网的图&lt;/figcaption&gt;&lt;/figure&gt;
 &lt;p&gt;然后部署了一个基于 Gridea + Github Page 的博客（也是现在这个网址）&lt;/p&gt;
 &lt;p&gt;好处就是有客户端，但是主题太少自由度不高，后来就放弃 Gridea 转向 &lt;a href=&quot;https://hexo.io/zh-cn/&quot;&gt;Hexo&lt;/a&gt; 了。（其实也是因为自己很久没维护了）&lt;/p&gt;
 &lt;p&gt;虽然同样是静态博客生成器，也是 Github Page 部署，Hexo的社区生态可能就要丰富一些qwq&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;Hexo官网截图&quot; loading=&quot;lazy&quot; width=&quot;2528&quot; height=&quot;3593&quot; src=&quot;https://azusaaa.com/_astro/hexo-blog-image.DKwvGLtr_f6P3i.webp&quot; /&gt;&lt;/p&gt;
+&lt;figure&gt;&lt;img alt=&quot;Hexo官网截图&quot; loading=&quot;lazy&quot; width=&quot;2528&quot; height=&quot;3593&quot; src=&quot;https://azusaaa.com/_astro/hexo-blog-image.DKwvGLtr_f6P3i.webp&quot; /&gt;&lt;figcaption&gt;Hexo官网截图&lt;/figcaption&gt;&lt;/figure&gt;
 &lt;h2&gt;搭建过程&lt;a href=&quot;https://azusaaa.com/posts/hexo-blog-tutorial/#%E6%90%AD%E5%BB%BA%E8%BF%87%E7%A8%8B&quot;&gt;&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;其实 &lt;a href=&quot;https://hexo.io/zh-cn/docs/&quot;&gt;Hexo文档&lt;/a&gt; 里就有&lt;/p&gt;
 &lt;h3&gt;1. 环境准备&lt;a href=&quot;https://azusaaa.com/posts/hexo-blog-tutorial/#1-%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87&quot;&gt;&lt;/a&gt;&lt;/h3&gt;

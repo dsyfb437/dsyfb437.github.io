@@ -149,7 +149,7 @@
       <author><name>朝雾杏沙</name></author>
       <link rel="alternate" href="https://azusaaa.com/posts/uestc-acm-icpc-24th-preliminary/"/>
       <summary type="text">第一次校赛qwq</summary>
-      <content type="html"><![CDATA[<p><img alt="最终结果" loading="lazy" width="2531" height="185" src="https://azusaaa.com/_astro/24th-pre-final_results.DKzObb3A_Z2aU47v.webp" /></p>
+      <content type="html"><![CDATA[<figure><img alt="最终结果" loading="lazy" width="2531" height="185" src="https://azusaaa.com/_astro/24th-pre-final_results.DKzObb3A_Z2aU47v.webp" /><figcaption>最终结果</figcaption></figure>
 <p>rank 50 ，solo 还可以喵，太久没打了，也不会评价难度，就按开题顺序水水</p>
 <hr />
 <p>几乎打满 awa</p>
@@ -226,11 +226,11 @@ J 是个最短路重叠问题。然后 A 也看了一眼。然后文件建好了
       <content type="html"><![CDATA[<p>upd 2026-10-28 : 现在已经在用 Astro 了，回头看之前写的这个为啥这么羞耻，还是公开了算了（</p>
 <h2>前言<a href="https://azusaaa.com/posts/hexo-blog-tutorial/#%E5%89%8D%E8%A8%80"></a></h2>
 <p>这个博客起源于2020年暑假发现的 <a href="https://open.gridea.dev/">Gridea</a> ，然后这个其实当时也是比较新的软件（RT</p>
-<p><img alt="Gridea官网的图" loading="lazy" width="2104" height="1408" src="https://azusaaa.com/_astro/gridea.CKehGs5m_pEFjb.webp" /></p>
+<figure><img alt="Gridea官网的图" loading="lazy" width="2104" height="1408" src="https://azusaaa.com/_astro/gridea.CKehGs5m_pEFjb.webp" /><figcaption>Gridea官网的图</figcaption></figure>
 <p>然后部署了一个基于 Gridea + Github Page 的博客（也是现在这个网址）</p>
 <p>好处就是有客户端，但是主题太少自由度不高，后来就放弃 Gridea 转向 <a href="https://hexo.io/zh-cn/">Hexo</a> 了。（其实也是因为自己很久没维护了）</p>
 <p>虽然同样是静态博客生成器，也是 Github Page 部署，Hexo的社区生态可能就要丰富一些qwq</p>
-<p><img alt="Hexo官网截图" loading="lazy" width="2528" height="3593" src="https://azusaaa.com/_astro/hexo-blog-image.DKwvGLtr_f6P3i.webp" /></p>
+<figure><img alt="Hexo官网截图" loading="lazy" width="2528" height="3593" src="https://azusaaa.com/_astro/hexo-blog-image.DKwvGLtr_f6P3i.webp" /><figcaption>Hexo官网截图</figcaption></figure>
 <h2>搭建过程<a href="https://azusaaa.com/posts/hexo-blog-tutorial/#%E6%90%AD%E5%BB%BA%E8%BF%87%E7%A8%8B"></a></h2>
 <p>其实 <a href="https://hexo.io/zh-cn/docs/">Hexo文档</a> 里就有</p>
 <h3>1. 环境准备<a href="https://azusaaa.com/posts/hexo-blog-tutorial/#1-%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87"></a></h3>
