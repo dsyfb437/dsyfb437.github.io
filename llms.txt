@@ -14,6 +14,7 @@
 - [打赏](https://azusaaa.com/sponsor/): 如果我的内容对你有帮助，欢迎通过以下方式打赏我，你的支持是我持续创作的动力！
 
 ## Recent Posts
+- [我为什么还要做一个 Wiki？](https://azusaaa.com/posts/why-a-wiki/): 我开始怀疑，建设这个 Wiki 究竟是我自己的需求，还是 AI 的能力催生出来的需求。
 - [根号分治](https://azusaaa.com/posts/sqrt-decomposition/): 上紫纪念，水一篇
 - [数论笔记](https://azusaaa.com/posts/number-theory-note/): 来点数论...
 - [2026 CCPC 长春 游记](https://azusaaa.com/posts/2026-ccpc-changchun/): 第一次ccpc qwq
