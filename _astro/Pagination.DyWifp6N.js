@@ -1,1 +1,0 @@
-import{t as e}from"./Pagination.pPcs7Kb4.js";export{e as default};
