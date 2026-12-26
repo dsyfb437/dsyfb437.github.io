@@ -1,1 +1,0 @@
-var e=/^en(?:-|$)/i.test("zh-CN"),t=(t,r)=>e?r:t;export{t};

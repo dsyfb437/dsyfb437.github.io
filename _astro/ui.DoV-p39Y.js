@@ -1,0 +1,1 @@
+var e={language:`zh-CN`,locales:[],textDirection:`ltr`,rootBase:`/`,primary:`zh-CN`},t={},n=/^en(?:-|$)/i.test(e.language),r=(e,r)=>n&&r!==void 0?r:Object.hasOwn(t,e)?t[e]:e;export{r as t};
