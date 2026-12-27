@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://azusaaa.com/feeds/tag/acm_fa1cffa116/atom.xml</id>
+  <title type="text">ACM — 朝西的窗</title>
+  <subtitle type="text">ACM — 朝西的窗</subtitle>
+  <updated>2026-10-19T10:08:49.000Z</updated>
+  <author><name>朝雾杏沙</name></author>
+  <link rel="alternate" href="https://azusaaa.com/archive/?tag=ACM"/>
+  <link rel="self" href="https://azusaaa.com/feeds/tag/acm_fa1cffa116/atom.xml"/>
+  <generator>Astro</generator>
+    <entry>
+      <id>https://azusaaa.com/posts/2026-ccpc-changchun/</id>
+      <title type="text">2026 CCPC 长春 游记</title>
+      <published>2026-10-19T10:08:49.000Z</published>
+      <updated>2026-10-19T10:08:49.000Z</updated>
+      <author><name>朝雾杏沙</name></author>
+      <link rel="alternate" href="https://azusaaa.com/posts/2026-ccpc-changchun/"/>
+      <summary type="text">第一次ccpc qwq</summary>
+      <content type="html"><![CDATA[<p>怎么只会写这种雷同的游记</p>
+<p>日落时分出发，em，忽然就是想写点东西了qwq</p>
+<p>毕竟第一次ccpc啦</p>
+<h2>Day ?<a href="https://azusaaa.com/posts/2026-ccpc-changchun/#day-"></a></h2>
+<p>本来THU出题有点吓哭的，不过和集训队协商下来打长春可以保1个ic，于是就来了</p>
+<p>结果后面还知道是新榜单模式，于是基本把训练重心放在准备ic上了（</p>
+<h2>Day 0<a href="https://azusaaa.com/posts/2026-ccpc-changchun/#day-0"></a></h2>
+<p>第一次坐飞机…</p>
+<p>飞机上一直在打喵赛克（</p>
+<p>总之就是长春好冷哇</p>
+<p>到酒店耍到3点</p>
+<h2>Day 1<a href="https://azusaaa.com/posts/2026-ccpc-changchun/#day-1"></a></h2>
+<p>有㊗️11点起来和队友去签到，</p>
+<p>领了三件不算好看的灰色卫衣，然后就没有别的伴手礼了，可惜</p>
+<p>品鉴一下东北师范的食堂，队友评价不如学子，我其实感觉还行（？），后来也没有再去吃过</p>
+<p>现场有一个比较小的米哈游抽奖活动，据说是1/10中奖概率，三个人只有队长中奖了，喜提一份周边</p>
+<p>然后进行神秘热身赛，开幕式不知道在干什么，一直在延迟</p>
+<p>现场的VSCode竟然配了cph，非常震惊，</p>
+<p>然后Ubuntu的GUI也是深得我心，也想放弃windows，给自己电脑上linux了（</p>
+<p>不过这个ccpcoj实在是非常诡异，交一题要10min，测一题要30min，似乎见到某群有人对测评机时间流速和选手机时间流速比较，应用相对论，得出测评机以80%+光速绕地球旋转（</p>
+<p>还有一些小问题比如就是似乎赛时可以通过修改队伍id查看其他队伍的交题情况（这样新榜单就失效了ww）</p>
+<p>总之oj问题似乎热身赛后都修好了</p>
+<p>还有就是题目，A题真的好难，所有人都是一眼ccpc但并不对</p>
+<p>等队友做完BC，想完D才发现oj上A题题面下面还有一个<code>hint.py</code></p>
+<p>打开发现竟然是凯撒加密的5条hint</p>
+<p>正好最近在学一点mmx，然后花了很长时间理解是题面的四个加点字 <code>秘密</code> 垂直对到标题上的对应字母拼起来</p>
+<p>哇，竟然是<code>love</code>❤️，出题人小巧思，，这个dapingguo</p>
+<p>热身赛快结束才AK，热身赛银了（</p>
+<p>出门尝试了东北烧烤，www</p>
+<p>回到酒店已经九点了ww，发现还有个算子赛可以打，拿dsh跑了几轮，最后还是只有28名的样子，惜败astra选手（</p>
+<p>早早睡了</p>
+<h2>Day 2<a href="https://azusaaa.com/posts/2026-ccpc-changchun/#day-2"></a></h2>
+<p>正式赛日</p>
+<p>随便在kfc吃了点早饭，前往赛场</p>
+<p>9点开赛qwq</p>
+<p>新赛制榜单确实很神秘，开赛半个小时没能找到一道签到题，基本上就是解榜一道我们做一道</p>
+<p>签完ACJ，看了看I，K，结果到最后都是差一点啊awa</p>
+<p>M解榜之前一直没发现这玩意可做，解了以后发现是个简单题（</p>
+<p>封榜前四题，dirt率为0，但都非常慢…</p>
+<p>4小时解榜发现E，G都是40+队，这个50队解榜的限制似乎有点过于巧妙了</p>
+<p>封榜后同时在开E，I，K，结果最后都没凑出来，E也是差一点（</p>
+<p>封榜前120多算是铜比较靠前的位置，打算开一两题出来冲一下银的，可惜了</p>
+<p>午饭麦好评</p>
+<p>最后rank146，铜了</p>
+<p>其实感觉是不太满意的，理论上应该做的更快一些，然后能多做出来个2题至少吧（</p>
+<p>果然还是太依赖榜单了，自己开题的能力不足捏</p>
+<p>赛后似乎发现隔壁西安有点爆（</p>
+<p>长春似乎算是符合预期（？），和俊杰的前瞻偏差不算很大</p>
+<p>南京加油捏</p>]]></content>
+    </entry>
+    <entry>
+      <id>https://azusaaa.com/posts/uestc-acm-icpc-24th-preliminary/</id>
+      <title type="text">第二十四届电子科技大学 ACM-ICPC 程序设计竞赛 初赛游记</title>
+      <published>2026-03-28T14:18:59.000Z</published>
+      <updated>2026-03-28T14:18:59.000Z</updated>
+      <author><name>朝雾杏沙</name></author>
+      <link rel="alternate" href="https://azusaaa.com/posts/uestc-acm-icpc-24th-preliminary/"/>
+      <summary type="text">第一次校赛qwq</summary>
+      <content type="html"><![CDATA[<figure><img alt="最终结果" loading="lazy" width="2531" height="185" src="https://azusaaa.com/_astro/24th-pre-final_results.DKzObb3A_Z2aU47v.webp" /><figcaption>最终结果</figcaption></figure>
+<p>rank 50 ，solo 还可以喵，太久没打了，也不会评价难度，就按开题顺序水水</p>
+<hr />
+<p>几乎打满 awa</p>
+<hr />
+<p><code>09:00</code> 开始比赛</p>
+<p><code>09:50</code> 起床</p>
+<h2>L<a href="https://azusaaa.com/posts/uestc-acm-icpc-24th-preliminary/#l"></a></h2>
+<p><code>约10:00</code> 看到大家都在早起做题，B、F、L 过的最多，于是决定先开L</p>
+<p><code>30min</code> 发现是个递推，然后还有逆元，找了个快速幂板子写了</p>
+<p><code>10:31</code> 交了一发 L，WA</p>
+<p><code>5min</code> 发现 0 没有逆元，补了个特判</p>
+<p><code>10:36</code> AC，第一题就吃 20min 罚时（</p>
+<h2>B<a href="https://azusaaa.com/posts/uestc-acm-icpc-24th-preliminary/#b"></a></h2>
+<p><code>30min</code> 开 B，发现是个背包，去翻背包九讲了，调半天发现自己忘记输入ABC了（</p>
+<p><code>11:12</code> 过 B，感觉自己做题好慢</p>
+<h2>F<a href="https://azusaaa.com/posts/uestc-acm-icpc-24th-preliminary/#f"></a></h2>
+<p><code>20min</code> 看 F，发现自己不会博弈，然后判了一下异或和为 <span><span><span><span></span><span>0</span></span></span></span> 以及非零堆数为 <span><span><span><span></span><span>2</span></span></span></span> （因为样例有个 <code>0 2 3</code> ），乱写凑正解说是</p>
+<p><code>11:32</code> 交了一发，果然 WA</p>
+<p><code>40min</code> 后来又补了异或和 <span><span><span><span></span><span>x</span></span></span></span> 和 <span><span><span><span></span><span>a</span><span>[</span><span>i</span><span>]</span></span></span></span> 相同，然后甚至补了非零堆数为偶数的判断（因为自己造了个 <code>1 2 3 4 5 6</code>）的数据</p>
+<p><code>11:39</code> <code>11:50</code> 又是两发 WA</p>
+<h2>Q<a href="https://azusaaa.com/posts/uestc-acm-icpc-24th-preliminary/#q"></a></h2>
+<p><code>40min</code> 又看到很多人做 Q ，去做 Q。感谢室友帮忙拿外卖！吃饭。Q 也是一道递推，做了半天样例一直有个点没过，怀疑是自己等比数列求和要求逆元然后模数不是质数有 bug 。改成倍增（应叫这个吧？）求等比数列和。然后过样例。</p>
+<p><code>12:31</code> 喜提 WA</p>
+<p><code>3min</code> 多加了个模（怀疑爆 long long 了）</p>
+<p><code>12:34</code> 意外地过了，然后场上人也渐渐多起来了，solo 确实不如组队，唉</p>
+<h2>F<a href="https://azusaaa.com/posts/uestc-acm-icpc-24th-preliminary/#f-1"></a></h2>
+<p><code>20min</code> 继续做 F，依然无思路，开始看 oi-wiki 的博弈论，收到一个 <a href="https://oi-wiki.org/math/game-theory/impartial-game/#moores-nim-k-%E6%B8%B8%E6%88%8F" target="_blank">Moore’s Nim-k 游戏</a> 的启发，决定考虑异或和 <span><span><span><span></span><span>x</span></span></span></span> 是否每一位都是 <span><span><span><span></span><span>1</span></span></span></span> 。写了个暴力右移同时判奇数。</p>
+<p><code>12:56</code> WA</p>
+<p><code>1min</code> 迅速发现万一只有一个数就先手直接赢了（此时依然没有意识到自己题读错了），补了个 <code>n==1</code> 的特判</p>
+<p><code>12:57</code> 依然 WA</p>
+<p><code>20min</code> 终于发现 <code>每次拿完后，如果剩下的所有石子堆的按位异或（BitwiseXOR）和是0，那么这回合拿石子的人就输了。</code> 一直被我读成 <code>每次拿完后，如果剩下的所有石子堆的按位异或（BitwiseXOR）和是0，那么这回合要拿石子的人就输了。</code></p>
+<p>就是理解成下家了，emmm，获得新题目思路，然后就顺理成章了，只有偶数堆或者一开始就是 <span><span><span><span></span><span>0</span></span></span></span> 能赢了，进度大大落后</p>
+<p><code>13:20</code> 终于A了，又获得 100min 罚时</p>
+<h2>P<a href="https://azusaaa.com/posts/uestc-acm-icpc-24th-preliminary/#p"></a></h2>
+<p><code>20min</code> 然后看了看场上，开始做 P ，估了一下 <span><span><span><span></span><span>x</span></span></span></span> 的范围就开始暴力枚举，但还是没有每次都重算一遍时长</p>
+<p><code>13:42</code> 直接交，WA</p>
+<p><code>8min</code> 感觉估计范围不准还是什么然后直接改成 <span><span><span><span></span><span>0</span></span></span></span> 到 <span><span><span><span></span><span>1</span><span>e</span><span>9</span></span></span></span>，然后天数每次 <span><span><span><span></span><span>1</span></span></span></span> 到 <span><span><span><span></span><span>n</span></span></span></span> 算一遍</p>
+<p><code>13:50</code> WA</p>
+<p><code>3min</code> 意识到 <span><span><span><span></span><span>x</span></span></span></span> 可能不止 <span><span><span><span></span><span>1</span><span>e</span><span>9</span></span></span></span> 换了 <span><span><span><span></span><span>2</span><span>e</span><span>18</span></span></span></span></p>
+<p><code>13:53</code> WA</p>
+<p><code>3min</code> 发现是正整数 <span><span><span><span></span><span>x</span></span></span></span> ，速改成 <span><span><span><span></span><span>1</span></span></span></span> 到 <span><span><span><span></span><span>1</span><span>e</span><span>9</span></span></span></span></p>
+<p><code>13:56</code> AC，呃，可能就是因为初赛不计罚时所以随便交，然后最后 8 题里垫底了（话说这个 P 我赛后才知道正解是二分来着，竟然没有 T）</p>
+<p><code>30min</code> 找下一题做，发现自己每次交完题都从 70 多名到 50 多名，可能大家都是这个速度？找了 H 题，读了半天发现题干一半以上在定义 “不降子段” ，呃，然后就用链表模拟删除了，同时考虑删除后连接导致不降子段数减少，两端的数据也兼顾到了。。</p>
+<p><code>14:24</code> WA</p>
+<p><code>30min</code> 依次又补充了一开始算不降子段数时漏的等号，链表两端端点外的指向，改了输出（甚至怀疑行末空格，但其实应该没问题），每改一次交一次，在 <code>14:24</code> <code>14:29</code> <code>14:41</code> <code>14:45</code> 分别喜提四个 WA。最后才发现自己少考虑了单独成列的情况，严格单调递减就每个都是了。</p>
+<p><code>14:53</code> AC，比赛过半</p>
+<h2>J<a href="https://azusaaa.com/posts/uestc-acm-icpc-24th-preliminary/#j"></a></h2>
+<p><code>1h</code> 开始考虑接下来做哪题，统计了一下剩下题当前的通过人数，考虑E，M，J。都看了看，E 看起来是道贪心，但感觉没那么简单，问了发现材料也可合成而且目标物品也可能会是自己材料的材料，感觉涉及什么拓扑排序（题解是优先队列）。M 是道交互题，昨天热身赛 B 就是交互。。。
+J 是个最短路重叠问题。然后 A 也看了一眼。然后文件建好了半天没进展，于是开 J 。找了个 dijkstra 板子，记录路径，然后模拟。</p>
+<p><code>16:42</code> 交一发，不出所料 TLE（但是没有WA，虽说纯模拟也不太会有错）</p>
+<p><code>1.2h</code> 然后就是乱调 J 题，找各种优化。把 dijkstra 范围改小，改成最短路两点之间（想来确实不行，可能会绕一下松弛），然后在 <code>16:44</code> WA ；换了一个堆优化的板子，又交一遍 <code>17:06</code> TLE ；不信邪，又改一遍遍历范围，竟然是 TLE (<code>17:14</code>)。反正虽说算复杂度已经 <span><span><span><span></span><span>1</span><span>e</span><span>11</span></span></span></span> 就是爆了，但还是试图 dijkstra 卡过去。。。</p>
+<p>最终还是翻到树上最短路可以用求 LCA ，然后也是没有了解细节就直接拿了 LCA 板子，结果是样例都没过（要是过了又是一发不明所以的 WA），后来改名白了又发现样例 <span><span><span><span></span><span>107</span><span>m</span><span>s</span></span></span></span> ，把 memset 去掉了，交题，<code>18:02</code> AC，至此算是已经过了 7 题，rank 53 。赛后知道这题其实纯暴力，然后很多人用树链剖分做？</p>
+<p>然而 acm 群里的管理有预测 8 题线的（去年 4 题），决定还是继续比赛，室友已经准备吃饭去了。</p>
+<h2>E<a href="https://azusaaa.com/posts/uestc-acm-icpc-24th-preliminary/#e"></a></h2>
+<p><code>1h</code> 开始看 E ，先是写了个贪心（问过了还是试一试），交了一发 RE(<code>18:43</code>)，竟然是读入前 <code>continue</code> 吗，改了当然还是 WA (<code>18:52</code>)，最终 E 也是没过</p>
+<h2>O<a href="https://azusaaa.com/posts/uestc-acm-icpc-24th-preliminary/#o"></a></h2>
+<p><code>19:10</code> 吃饭。</p>
+<p><code>1h</code> 发现 O 是个打表题（呃，反正就是 <span><span><span><span></span><span>1</span></span></span></span> 到 <span><span><span><span></span><span>1</span><span>e</span><span>9</span></span></span></span> 质数的子集，然后花大概 30min 打了个表，然后又花大概 30min 写了剩下的输出。</p>
+<p><code>20:12</code> WA</p>
+<p><code>20min</code> 调 20min ，疯狂交题，又吃 3 发 WA（<code>20:18</code> <code>20:21</code> <code>20:26</code>）。然后总结下来就是要注意左端点尽量小，然后比较的时候还有左右端点，标准也要统一。</p>
+<p><code>20:32</code> 终于 AC 了，然后发现已经封榜了，也只剩不到 30min 了。看了 M 其实有思路可以二分那个环，但赛时确实没有时间了。。</p>
+<hr />
+<p>12h 超长初赛。还是有很多不足吧，感觉考了很多图论的知识都不会（只知道概念不会实现），然后快速幂也只会搬板子。赛时也没有很好的发挥，一直是跟着榜在做题，有些题都没仔细思考。</p>
+<p>应该是能进决赛吧。希望一周后线下能有更好的表现吧。</p>]]></content>
+    </entry>
+</feed>
