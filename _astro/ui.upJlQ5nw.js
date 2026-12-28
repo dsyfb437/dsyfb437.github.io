@@ -1,0 +1,1 @@
+var e={},t=/^en(?:-|$)/i.test(`zh-CN`),n=(n,r)=>t&&r!==void 0?r:Object.hasOwn(e,n)?e[n]:n;export{n as t};

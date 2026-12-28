@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>算法 — 朝西的窗</title><description>算法 — 朝西的窗</description><link>https://azusaaa.com/archive/?category=%E7%AE%97%E6%B3%95</link><language>zh-CN</language><dc:creator>朝雾杏沙</dc:creator><atom:link href="https://azusaaa.com/feeds/category/suan4-fa3_af84cfb6c1/rss.xml" rel="self" type="application/rss+xml"/><item><title>根号分治</title><link>https://azusaaa.com/posts/sqrt-decomposition/</link><guid isPermaLink="true">https://azusaaa.com/posts/sqrt-decomposition/</guid><description>上紫纪念，水一篇</description><pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;上紫纪念，水一篇&lt;/p&gt;
 &lt;div&gt;
-&lt;p&gt;&lt;img alt=&quot;Codeforces&quot; loading=&quot;lazy&quot; width=&quot;127&quot; height=&quot;20&quot; src=&quot;https://azusaaa.com/_astro/codeforces-dsyfb_437.DRoJj8bI_BCs1i.svg&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;Codeforces&quot; loading=&quot;lazy&quot; width=&quot;127&quot; height=&quot;20&quot; src=&quot;https://azusaaa.com/_astro/codeforces-dsyfb_437.DRoJj8bI_Z1qL2rs.svg&quot; /&gt;&lt;/p&gt;
 &lt;/div&gt;
 &lt;p&gt;昨晚 cf 的F：&lt;a href=&quot;https://codeforces.com/contest/2285/problem/F&quot; target=&quot;_blank&quot;&gt;2285F - Mooclear Reactor 3&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;这是一个并查集，然后每次合并时如果爆炸就会全部拆成单点&lt;/p&gt;
