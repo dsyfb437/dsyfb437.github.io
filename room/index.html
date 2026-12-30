@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; script-src https://stats.azusaaa.com/room/assets/9c5eee5b0c77f347/; style-src https://stats.azusaaa.com/room/assets/9c5eee5b0c77f347/; img-src data: https://stats.azusaaa.com/room/; connect-src https://stats.azusaaa.com/room/">
+<meta name="theme-color" content="#0d101f">
+<title>Another Azusa · さじ式ミク</title>
+<meta name="description" content="小杏沙现在在做什么？看看她的房间。A real-time room for Asagiri Azusa.">
+<link rel="canonical" href="https://azusaaa.com/room/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Another Azusa · 杏沙的房间">
+<meta property="og:image" content="https://stats.azusaaa.com/room/still.webp">
+<meta property="og:url" content="https://azusaaa.com/room/">
+<link rel="preconnect" crossorigin href="https://stats.azusaaa.com">
+<link rel="preload" as="fetch" href="https://stats.azusaaa.com/room/assets/9c5eee5b0c77f347/room.bin" crossorigin>
+<link rel="preload" as="fetch" href="https://stats.azusaaa.com/room/assets/9c5eee5b0c77f347/saji.bin" crossorigin>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2044%2044%22%20fill%3D%22none%22%20aria-hidden%3D%22true%22%3E%3Cpath%20fill%3D%22%2317263f%22%20d%3D%22M5%2036V20C5-1%2037-1%2037%2020v16z%22%2F%3E%3Cpath%20d%3D%22M5%2036V19.5a16%2016%200%200%201%2029.5-8.6M37%2023v13M2.5%2036.5h37%22%20stroke%3D%22%23a4e3f7%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M21.8%2011a10.1%2010.1%200%201%200%207.4%2015.5A11.5%2011.5%200%200%201%2021.8%2011Z%22%20fill%3D%22%23ffe1b8%22%2F%3E%3Cpath%20d%3D%22M34%208c1.6%206.9%201.9%207.2%208%209-6.1%201.5-6.4%201.8-8%208-1.3-6.2-1.8-6.5-8-8%206.2-1.8%206.7-2.1%208-9Z%22%20fill%3D%22%23b3edff%22%2F%3E%3Ccircle%20fill%3D%22%23ffe5be%22%20cx%3D%2227%22%20cy%3D%228.4%22%20r%3D%221.35%22%2F%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="https://stats.azusaaa.com/room/assets/9c5eee5b0c77f347/viewer.css" integrity="sha256-1rhehWAW6DgFAB+SVOT0RqIbRUjfseWqKWqNNHNEvIc=" crossorigin="anonymous">
+</head>
+<body data-status="loading" data-mode="room" data-light="night">
+<main>
+<header>
+<div class="brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" fill="none" aria-hidden="true"><path fill="#17263f" d="M5 36V20C5-1 37-1 37 20v16z"/><path d="M5 36V19.5a16 16 0 0 1 29.5-8.6M37 23v13M2.5 36.5h37" stroke="#a4e3f7" stroke-width="2.4" stroke-linecap="round"/><path d="M21.8 11a10.1 10.1 0 1 0 7.4 15.5A11.5 11.5 0 0 1 21.8 11Z" fill="#ffe1b8"/><path d="M34 8c1.6 6.9 1.9 7.2 8 9-6.1 1.5-6.4 1.8-8 8-1.3-6.2-1.8-6.5-8-8 6.2-1.8 6.7-2.1 8-9Z" fill="#b3edff"/><circle fill="#ffe5be" cx="27" cy="8.4" r="1.35"/></svg><h1>Another <i>Azusa</i></h1></div>
+<div class="bar">
+<div id="timebox"><i></i><span id="zone"></span><time id="clock">--:--</time></div>
+<button type="button" data-label="language" id="lang" lang="en">EN</button>
+<button type="button" id="about" data-label="info" aria-label="关于这间房" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 16.4V11m0-3.7v.3" stroke-width="2.3"/></svg></button>
+</div>
+</header>
+<section id="player" aria-label="Another Azusa">
+<div id="view">
+<img id="poster" alt="杏沙的房间 · Another Azusa" width="1152" height="576" src="https://stats.azusaaa.com/room/still.webp" fetchpriority="high">
+<canvas id="world" width="1152" height="576" data-label="drag" tabindex="0"></canvas>
+<button type="button" id="swap" data-label="swap"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h16l-4-4m6 10H5l4 4"/></svg></button>
+<div class="hud">
+<div id="scene" aria-live="polite"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6.7V12l3.4 2.2"/></svg><span id="activity"></span></div>
+<a id="open-room" data-label="openRoom" href="https://azusaaa.com/room/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+</div>
+<div class="pins" hidden><a href="https://azusaaa.com/" target="_blank" rel="noopener noreferrer" data-point="blog" data-label="pin_blog"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V11a8 8 0 0 1 16 0v10M2 21h20M4 12h16M12 3v18"/></svg><span data-t="blog">朝西的窗</span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a href="https://github.com/dsyfb437" target="_blank" rel="noopener noreferrer" data-point="github" data-label="pin_github"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .9A11.1 11.1 0 0 0 8.5 22.5c.55.1.76-.24.76-.53l-.02-2.06c-3.1.68-3.75-1.32-3.75-1.32-.5-1.3-1.23-1.65-1.23-1.65-1-.68.08-.68.08-.68 1.1.08 1.7 1.15 1.7 1.15.99 1.71 2.6 1.22 3.24.93.1-.72.38-1.22.7-1.5-2.5-.28-5.12-1.25-5.12-5.56 0-1.23.45-2.25 1.16-3.03-.12-.29-.5-1.44.12-3 0 0 .95-.31 3.1 1.16a10.8 10.8 0 0 1 5.7 0c2.12-1.47 3.07-1.16 3.07-1.16.62 1.55.24 2.71.12 3 .74.78 1.16 1.8 1.16 3.03 0 4.32-2.62 5.26-5.12 5.55.4.35.77 1.03.77 2.09l-.02 3.05c0 .3.21.64.78.53A11.1 11.1 0 0 0 12 .9Z"/></svg><span data-t="github">GitHub</span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a href="https://codeforces.com/profile/dsyfb_437" target="_blank" rel="noopener noreferrer" data-point="codeforces" data-label="pin_codeforces"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g fill="currentColor" stroke="none"><rect x="2" y="8" width="5.4" height="12" rx=".8" fill="#f8cc77"/><rect x="9.3" y="3" width="5.4" height="17" rx=".8" fill="#80b9fb"/><rect x="16.6" y="11" width="5.4" height="9" rx=".8" fill="#f993aa"/></g></svg><span data-t="codeforces">Codeforces</span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a href="https://osu.ppy.sh/users/azusaaa/mania" target="_blank" rel="noopener noreferrer" data-point="osu" data-label="pin_osu"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10.6" fill="#db6b9f" stroke="white"/><text x="12" y="15" text-anchor="middle" font-family="Arial,sans-serif" font-size="9.6" font-weight="bold" fill="white" stroke="none">osu!</text></svg><span data-t="osu">osu!</span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div>
+<div id="feedback" role="status" hidden></div>
+<div id="fallback" aria-live="polite"><span id="status"></span><button type="button" id="reload" hidden><span data-t="retryLoad">重新加载</span></button><noscript>启用 JavaScript 后，可以看到杏沙在房间里活动。<br>Hatsune Miku © Crypton Future Media, Inc. 2007<br>この作品は<a href="https://piapro.jp/license/pcl" target="_blank" rel="noopener noreferrer" >ピアプロ・キャラクター・ライセンス</a>に基づいてクリプトン・フューチャー・メディア株式会社のキャラクター「初音ミク」を描いたものです。</noscript></div>
+</div>
+<div id="tools">
+<div id="views" data-label="navigation" role="group"><button type="button" id="view-room" data-label="room" aria-label="全景" data-view="room" aria-pressed="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.4 12 3l9 7.4V19a1.85 1.85 0 0 1-2 2H5a1.85 1.85 0 0 1-2-2Z"/><path d="M9 21v-7h6v7"/></svg><span data-t="room">全景</span></button><button type="button" id="view-face" data-label="face" aria-label="近景" data-view="face" aria-pressed="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V6a2 2 0 0 1 2-2h3m6 0h3a2 2 0 0 1 2 2v3m0 6v3a2 2 0 0 1-2 2h-3m-6 0H6a2 2 0 0 1-2-2v-3m5-6v1.5m6-1.5v1.5m-6 3c1.5 2.6 4.5 2.6 6 0"/></svg><span data-t="face">近景</span></button><button type="button" id="view-side" data-label="side" aria-label="侧面" data-view="side" aria-pressed="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h2a3 3 0 0 0 3-3V3m-5 9h16l1 3H3Zm1 4v5m14-5v5m-7-10-2-5h9l1 5ZM4 4h1m12 12h1"/></svg><span data-t="side">侧面</span></button><button type="button" id="view-keys" data-label="keys" aria-label="键盘" data-view="keys" aria-pressed="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2.4"/><path d="M6 9h.1M10 9h.1M14 9h.1M18 9h.1M6 12h.1M10 12h.1M14 12h.1M18 12h.1M8 15.3h8"/></svg><span data-t="keys">键盘</span></button></div>
+<div class="commands" data-label="utilities" role="group">
+<button type="button" id="embed-notes" data-label="info" aria-label="关于这间房" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 16.4V11m0-3.7v.3" stroke-width="2.3"/></svg></button>
+<button type="button" id="motion" data-label="pause" aria-label="暂停本地动画" ><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14m8-14v14" stroke-width="3.4"/></svg></button><button type="button" id="pip" data-label="pip" aria-label="小窗" aria-pressed="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2.5"/><rect x="5.5" y="11.5" width="7.5" height="5.2" rx=".8" fill="currentColor" stroke-width="1.15"/></svg></button><button type="button" id="reset" data-label="reset" aria-label="恢复视角" ><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v6h6m-5.8-.6a8.3 8.3 0 1 1 .6 7"/></svg></button><button type="button" id="camera" data-label="camera" aria-label="保存当前画面" ><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6.9h4L9 4h6l2 2.9h3A1.6 1.6 0 0 1 21.6 8.5v10A1.6 1.6 0 0 1 20 20H4a1.6 1.6 0 0 1-1.6-1.5v-10A1.6 1.6 0 0 1 3 6.9Z"/><circle cx="12" cy="13" r="4"/></svg></button><button type="button" id="screen" data-label="enter" aria-label="全屏" ><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg></button>
+</div>
+</div>
+<button type="button" id="toggle" data-label="toggle" aria-label="显示或隐藏控制栏" ><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h.1m6.9 0h.1m6.9 0h.1" stroke-width="3.5"/></svg></button>
+<dialog id="notes" aria-labelledby="who">
+<div class="line"><h2 id="who">Another Azusa</h2><button type="button" id="close-notes" data-label="close" aria-label="关闭" class="close"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
+<p class="intro"><span data-t="about">我想在互联网上养一个自己。</span></p><p><span data-t="story">她叫朝雾杏沙。她没有早八，睡醒了可能会翻两页书，也可能又坐回电脑前。她的长相还没定，暂时借初音未来的样子。</span></p>
+<p><span data-t="how">拖动旋转，滚轮或双指缩放，双击复位。点小窗交换机位。听歌或看窗外时，点一下她的脸试试。</span><small><span data-t="shortcuts">空格暂停动作 · 1–4 切换机位 · P 小窗 · R 复位 · F 全屏</span></small></p><p><span data-t="privacy">房间按服务器上的北京时间生活。过去几天我在 GitHub、Codeforces 和 osu!mania 的公开活动偶尔影响她的兴趣。你看到的是她自己的作息，无法由此知道我是否在线。屏幕上的代码是预设片段，网页不记录你的输入。</span></p>
+<hr>
+<p><span data-t="personal">个人非商业同人作品。暂借さじ式初音ミク的外形。针对房间重新调整了坐姿、手指、衣物、头发和表情动作，家具部分来自 Kenney 的 Furniture Kit。</span></p>
+<p lang="ja">改変元　<a href="https://booth.pm/ja/items/7803408" target="_blank" rel="noopener noreferrer" >さじ式初音ミク Ver.1.2.2</a><br>企画、製作　市川左次郎（さじ）<br>テクスチャ協力　みくりや</p>
+<p lang="ja">この作品は<a href="https://piapro.jp/license/pcl" target="_blank" rel="noopener noreferrer" >ピアプロ・キャラクター・ライセンス</a>に基づいてクリプトン・フューチャー・メディア株式会社のキャラクター「初音ミク」を描いたものです。<br>クリプトン・フューチャー・メディアが定める<a href="https://piapro.jp/license/character_guideline" target="_blank" rel="noopener noreferrer" >キャラクター利用のガイドライン</a>をお守りいただくこと。</p>
+<p lang="en">Hatsune Miku © <a href="https://piapro.net/intl/en_for_creators.html" target="_blank" rel="noopener noreferrer" >Crypton Future Media, Inc. 2007</a><br><a href="https://kenney.nl/assets/furniture-kit" target="_blank" rel="noopener noreferrer" >Furniture Kit · Kenney</a> · CC0</p>
+<details><summary><span data-t="credit">署名与许可</span></summary><p><a href="https://stats.azusaaa.com/room/ReadMe.txt" target="_blank" rel="noopener noreferrer" >ReadMe.txt</a> · <a href="https://stats.azusaaa.com/room/NOTICE.txt" target="_blank" rel="noopener noreferrer" >NOTICE.txt</a></p><pre>Another Azusa · 朝霧杏沙の部屋
+Personal non-commercial fan work adapted from さじ式初音ミク Ver.1.2.2
+
+改変元　さじ式初音ミク1.2.2.pmx
+企画、製作　市川左次郎（さじ）
+テクスチャ協力　みくりや（友人）
+https://booth.pm/ja/items/7803408
+
+変更点　椅子と机に合わせた着座姿勢、手指、衣装、髪、表情の動作調整、照明、WebGL 用データ変換とテクスチャの縮小。オリジナルの PMX を直接変更していません。
+Adapted for the room with a seated pose, garment fitting, hair and
+finger animation, expression control, lighting, texture resizing and
+conversion to a packed WebGL mesh. The source PMX remains unchanged.
+The model author's complete original ReadMe.txt accompanies this room.
+
+この作品はピアプロ・キャラクター・ライセンスに基づいてクリプトン・フューチャー・メディア株式会社のキャラクター「初音ミク」を描いたものです。
+https://piapro.jp/license/pcl
+クリプトン・フューチャー・メディアが定めるキャラクター利用のガイドライン（https://piapro.jp/license/character_guideline）をお守りいただくこと。
+再配布の際は原作者の ReadMe.txt と本表示を添付し、記載の利用条件に従ってください。
+Hatsune Miku © Crypton Future Media, Inc. 2007
+https://piapro.net/intl/en_for_creators.html
+
+Room geometry includes adapted models from Kenney Furniture Kit 2.0.
+https://kenney.nl/assets/furniture-kit
+Creative Commons Zero 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+
+three.js 0.180.0
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+—— ReadMe.txt ——
+
+さじ式ミク
+
+※歌舞伎俳優活動とは無関係の私的な非営利の趣味として制作しています。
+
+まだ粗削りです、とりあえず動く段階まで仕上げました。
+腕や足の貫通が気になる場合はモーフで調整が可能になっております。
+歌舞伎役者としての本業に支障がないようにアップデートをしていく予定です。リクエスト等ございましたらXまでご連絡ください。
+
+このデータは「初音ミク」のMikuMikuDance用モデルデータ、「さじ式初音ミク」です。
+利用規約を全て確認、同意の上でご利用ください。
+
+企画、製作：市川左次郎（さじ）
+テクスチャ協力：みくりや（友人）
+
+利用規約
+■無改造利用 or ピアプロ・キャラクター・ライセンス対象内キャラクターでの改造利用■
+クリプトン・フューチャー・メディア株式会社のピアプロ・キャラクター・ライセンスに基づきご利用ください。
+http://piapro.jp/license/character_guideline
+
+■ピアプロ・キャラクター・ライセンス対象外キャラクターでの改造利用■
+非営利の利用であればOKですが、商用利用は原則禁止とさせて頂きます。
+同人レベルでの営利目的については禁止はしませんが、
+ご利用の際は必ず市川左次郎までご連絡頂きますようお願い致します。
+（著しく公序良俗に反するなど、品性を疑われるような表現などでのご使用はご遠慮ください。）
+
+■再配布について■
+ピアプロ・キャラクター・ライセンス対象内外問わず、上記規約内であれば再配布OKです。
+但し、その際はこの文章を同梱し、モデル製作者と改変元を明記してください。
+
+※利用規約は変更される場合があります。また、変更内容は過去の全てのバージョンに適用となります。
+
+更新履歴
+25.12.25
+公開
+
+免責
+本データの使用による損害に対して当方は一切責任を負いません。
+
+今後のアップデート（修正点）予定
+・モーフの干渉
+・スカートを物理演算にすること
+・標準モーフや様々な表情の追加
+・ツインテールの挙動
+・ネクタイの中央の謎の線を消す
+・パンツのテクスチャ修正
+
+連絡先
+https://x.com/Sajiro_Ichikawa</pre></details>
+</dialog>
+</section>
+<footer>
+<div class="caption"><p id="phrase"></p><small id="hint"></small><div id="echo" hidden><kbd id="strike"></kbd><samp id="line"></samp></div></div>
+<nav data-label="links"><button type="button" id="map" data-label="explore" aria-label="找找我的主页" aria-pressed="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5.5 3 8v13l6-2.5 6 2.5 6-2.5v-7M9 6v12m6 0v3M18 6c0 2.5-3 6-3 6s-3-3.5-3-6a3 3 0 0 1 6 0Z"/><circle cx="15" cy="6" r=".6" fill="currentColor"/></svg></button><span class="divider"></span><a href="https://azusaaa.com/" target="_blank" rel="noopener noreferrer" data-label="blog"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V11a8 8 0 0 1 16 0v10M2 21h20M4 12h16M12 3v18"/></svg></a><a href="https://github.com/dsyfb437" target="_blank" rel="noopener noreferrer" data-label="github"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .9A11.1 11.1 0 0 0 8.5 22.5c.55.1.76-.24.76-.53l-.02-2.06c-3.1.68-3.75-1.32-3.75-1.32-.5-1.3-1.23-1.65-1.23-1.65-1-.68.08-.68.08-.68 1.1.08 1.7 1.15 1.7 1.15.99 1.71 2.6 1.22 3.24.93.1-.72.38-1.22.7-1.5-2.5-.28-5.12-1.25-5.12-5.56 0-1.23.45-2.25 1.16-3.03-.12-.29-.5-1.44.12-3 0 0 .95-.31 3.1 1.16a10.8 10.8 0 0 1 5.7 0c2.12-1.47 3.07-1.16 3.07-1.16.62 1.55.24 2.71.12 3 .74.78 1.16 1.8 1.16 3.03 0 4.32-2.62 5.26-5.12 5.55.4.35.77 1.03.77 2.09l-.02 3.05c0 .3.21.64.78.53A11.1 11.1 0 0 0 12 .9Z"/></svg></a><a href="https://codeforces.com/profile/dsyfb_437" target="_blank" rel="noopener noreferrer" data-label="codeforces"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g fill="currentColor" stroke="none"><rect x="2" y="8" width="5.4" height="12" rx=".8" fill="#f8cc77"/><rect x="9.3" y="3" width="5.4" height="17" rx=".8" fill="#80b9fb"/><rect x="16.6" y="11" width="5.4" height="9" rx=".8" fill="#f993aa"/></g></svg></a><a href="https://osu.ppy.sh/users/azusaaa/mania" target="_blank" rel="noopener noreferrer" data-label="osu"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10.6" fill="#db6b9f" stroke="white"/><text x="12" y="15" text-anchor="middle" font-family="Arial,sans-serif" font-size="9.6" font-weight="bold" fill="white" stroke="none">osu!</text></svg></a></nav>
+</footer>
+<button type="button" id="attribution" aria-haspopup="dialog"><span>さじ式ミク · 市川左次郎（さじ）</span><span> · </span><span>Hatsune Miku © CFM</span><span> · </span><span data-t="credit">署名与许可</span></button>
+</main>
+<script defer src="https://stats.azusaaa.com/room/assets/9c5eee5b0c77f347/viewer.js" integrity="sha256-NnBsokk18JZLRmL2cTUZBqCQzz7aWIk25f+9i8gt5j8=" crossorigin="anonymous"></script>
+</body></html>
