@@ -79,14 +79,14 @@
 <p>然后觉得太紧凑了，调了一下间距，又觉得上面的背景图有点奇怪，换了一张，切到深色模式看了一下，呃，先不放了吧</p>
 <p>于是就变成了现在这个样子</p>
 <h2>一个小问题<a href="https://azusaaa.com/posts/making-awai/#%E4%B8%80%E4%B8%AA%E5%B0%8F%E9%97%AE%E9%A2%98"></a></h2>
-<p>最开始是直接在我自己的博客上改的，后来想着做个主题给别人用，就把自己的文章、友链之类的换掉，放了几篇示例文章，又部署了一个<a href="https://azusaaa.com/awai/">演示站</a></p>
+<p>最开始是直接在我自己的博客上改的，后来想着做个主题给别人用，就把自己的文章、友链之类的换掉，放了几篇示例文章，又部署了一个<a href="https://awai-demo.vercel.app/" target="_blank">演示站</a></p>
 <p>然后每次改了点什么就得跟 codex 说一句，记得我自己的博客也改一下啊</p>
 <p>后来忽然想到，那假如真的有人用了这个主题，岂不是每次我改了点什么，他也得自己改一遍</p>
 <p>于是又去搓了个更新主题的脚本，发新版本的时候顺便给我自己的博客升一下，看看有没有炸</p>
 <p>然后前几天改文档的时候我跟 codex 说</p>
 <blockquote><p>然后现在安装量为0，其实不需要升级的说明（</p></blockquote>
 <p>呃，好像我自己就是那个需要升级的人</p>
-<p><a href="https://azusaaa.com/awai/guide/preview/#try-article">拿这篇文章试试 Awai</a></p>]]></content>
+<p><a href="https://awai-demo.vercel.app/setup/#try-article" target="_blank">拿这篇文章试试 Awai</a></p>]]></content>
     </entry>
     <entry>
       <id>https://azusaaa.com/posts/hexo-blog-tutorial/</id>

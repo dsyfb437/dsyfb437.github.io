@@ -61,14 +61,14 @@
 &lt;p&gt;然后觉得太紧凑了，调了一下间距，又觉得上面的背景图有点奇怪，换了一张，切到深色模式看了一下，呃，先不放了吧&lt;/p&gt;
 &lt;p&gt;于是就变成了现在这个样子&lt;/p&gt;
 &lt;h2&gt;一个小问题&lt;a href=&quot;https://azusaaa.com/posts/making-awai/#%E4%B8%80%E4%B8%AA%E5%B0%8F%E9%97%AE%E9%A2%98&quot;&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;最开始是直接在我自己的博客上改的，后来想着做个主题给别人用，就把自己的文章、友链之类的换掉，放了几篇示例文章，又部署了一个&lt;a href=&quot;https://azusaaa.com/awai/&quot;&gt;演示站&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;最开始是直接在我自己的博客上改的，后来想着做个主题给别人用，就把自己的文章、友链之类的换掉，放了几篇示例文章，又部署了一个&lt;a href=&quot;https://awai-demo.vercel.app/&quot; target=&quot;_blank&quot;&gt;演示站&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;然后每次改了点什么就得跟 codex 说一句，记得我自己的博客也改一下啊&lt;/p&gt;
 &lt;p&gt;后来忽然想到，那假如真的有人用了这个主题，岂不是每次我改了点什么，他也得自己改一遍&lt;/p&gt;
 &lt;p&gt;于是又去搓了个更新主题的脚本，发新版本的时候顺便给我自己的博客升一下，看看有没有炸&lt;/p&gt;
 &lt;p&gt;然后前几天改文档的时候我跟 codex 说&lt;/p&gt;
 &lt;blockquote&gt;&lt;p&gt;然后现在安装量为0，其实不需要升级的说明（&lt;/p&gt;&lt;/blockquote&gt;
 &lt;p&gt;呃，好像我自己就是那个需要升级的人&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://azusaaa.com/awai/guide/preview/#try-article&quot;&gt;拿这篇文章试试 Awai&lt;/a&gt;&lt;/p&gt;</content:encoded><dc:creator>朝雾杏沙</dc:creator></item><item><title>Hexo 博客搭建教程</title><link>https://azusaaa.com/posts/hexo-blog-tutorial/</link><guid isPermaLink="true">https://azusaaa.com/posts/hexo-blog-tutorial/</guid><description>从零开始的个人博客搭建！</description><pubDate>Wed, 18 Feb 2026 14:51:27 GMT</pubDate><content:encoded>&lt;p&gt;upd 2026-10-28 : 现在已经在用 Astro 了，回头看之前写的这个为啥这么羞耻，还是公开了算了（&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://awai-demo.vercel.app/setup/#try-article&quot; target=&quot;_blank&quot;&gt;拿这篇文章试试 Awai&lt;/a&gt;&lt;/p&gt;</content:encoded><dc:creator>朝雾杏沙</dc:creator></item><item><title>Hexo 博客搭建教程</title><link>https://azusaaa.com/posts/hexo-blog-tutorial/</link><guid isPermaLink="true">https://azusaaa.com/posts/hexo-blog-tutorial/</guid><description>从零开始的个人博客搭建！</description><pubDate>Wed, 18 Feb 2026 14:51:27 GMT</pubDate><content:encoded>&lt;p&gt;upd 2026-10-28 : 现在已经在用 Astro 了，回头看之前写的这个为啥这么羞耻，还是公开了算了（&lt;/p&gt;
 &lt;h2&gt;前言&lt;a href=&quot;https://azusaaa.com/posts/hexo-blog-tutorial/#%E5%89%8D%E8%A8%80&quot;&gt;&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;这个博客起源于2020年暑假发现的 &lt;a href=&quot;https://open.gridea.dev/&quot; target=&quot;_blank&quot;&gt;Gridea&lt;/a&gt; ，然后这个其实当时也是比较新的软件（RT&lt;/p&gt;
 &lt;figure&gt;&lt;img alt=&quot;Gridea官网的图&quot; loading=&quot;lazy&quot; width=&quot;2104&quot; height=&quot;1408&quot; src=&quot;https://azusaaa.com/_astro/gridea.CKehGs5m_pEFjb.webp&quot; /&gt;&lt;figcaption&gt;Gridea官网的图&lt;/figcaption&gt;&lt;/figure&gt;
