@@ -4,9 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; script-src https://stats.azusaaa.com/room/assets/a5f1e86122e3ed84/; style-src https://stats.azusaaa.com/room/assets/a5f1e86122e3ed84/; img-src data: https://stats.azusaaa.com/room/; connect-src https://stats.azusaaa.com/room/">
-<meta name="theme-color" content="#15121f">
-<title>Another Azusa · さじ式ミク</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; script-src https://stats.azusaaa.com/room/assets/8e756130ff052e1d/ 'sha256-nI/LRtaRlHN2NqggG45vKRlfb43RQVXlvDB+PONsAm4='; style-src https://stats.azusaaa.com/room/assets/8e756130ff052e1d/; img-src data: 'self' https://stats.azusaaa.com/room/; font-src https://azusaaa.com/_astro/; connect-src https://stats.azusaaa.com/room/">
+<meta name="theme-color" content="#ffffff">
+<script>// Use the same preference as Awai before the first paint, even without WebGL.
+(()=>{
+  let choice
+  try { choice=localStorage.getItem('theme') } catch {}
+  const dark=choice==='dark'||(choice!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches)
+  document.documentElement.classList.toggle('dark',dark)
+  document.querySelector('meta[name="theme-color"]').content=dark?'#101b26':'#ffffff'
+})()</script>
+<title>小杏沙的房间 · 朝西的窗</title>
 <meta name="description" content="小杏沙现在在做什么？看看她的房间。A real-time room for Asagiri Azusa.">
 <link rel="canonical" href="https://azusaaa.com/room/">
 <meta property="og:type" content="website">
@@ -14,19 +22,32 @@
 <meta property="og:image" content="https://stats.azusaaa.com/room/still.webp">
 <meta property="og:url" content="https://azusaaa.com/room/">
 <link rel="preconnect" crossorigin href="https://stats.azusaaa.com">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2044%2044%22%20fill%3D%22none%22%20aria-hidden%3D%22true%22%3E%3Cpath%20fill%3D%22%23302441%22%20d%3D%22M5%2036V20C5-1%2037-1%2037%2020v16z%22%2F%3E%3Cpath%20d%3D%22M5%2036V19.5a16%2016%200%200%201%2029.5-8.6M37%2023v13M2.5%2036.5h37%22%20stroke%3D%22%23d3bdff%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M21.8%2011a10.1%2010.1%200%201%200%207.4%2015.5A11.5%2011.5%200%200%201%2021.8%2011Z%22%20fill%3D%22%23ffe1b8%22%2F%3E%3Cpath%20d%3D%22M34%208c1.6%206.9%201.9%207.2%208%209-6.1%201.5-6.4%201.8-8%208-1.3-6.2-1.8-6.5-8-8%206.2-1.8%206.7-2.1%208-9Z%22%20fill%3D%22%23e7d6ff%22%2F%3E%3Ccircle%20fill%3D%22%23ffe5be%22%20cx%3D%2227%22%20cy%3D%228.4%22%20r%3D%221.35%22%2F%3E%3C%2Fsvg%3E">
-<link rel="stylesheet" href="https://stats.azusaaa.com/room/assets/a5f1e86122e3ed84/viewer.css" integrity="sha256-NpaGfetSsn2MHJmK9MW/dLzy70M9ZVDwaYpoKhcA4f8=" crossorigin="anonymous">
+<link rel="icon" id="site-icon" type="image/png" href="/favicon/favicon-light-32.png">
+<link rel="stylesheet" href="https://stats.azusaaa.com/room/assets/8e756130ff052e1d/viewer.css" integrity="sha256-TyJFkJgWyovpSxMBxY7eqYRdPE/5S6CU+Z8tsTt7a1k=" crossorigin="anonymous">
 </head>
 <body data-status="loading" data-mode="room" data-light="night">
 <main>
 <header>
-<div class="brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" fill="none" aria-hidden="true"><path fill="#302441" d="M5 36V20C5-1 37-1 37 20v16z"/><path d="M5 36V19.5a16 16 0 0 1 29.5-8.6M37 23v13M2.5 36.5h37" stroke="#d3bdff" stroke-width="2.4" stroke-linecap="round"/><path d="M21.8 11a10.1 10.1 0 1 0 7.4 15.5A11.5 11.5 0 0 1 21.8 11Z" fill="#ffe1b8"/><path d="M34 8c1.6 6.9 1.9 7.2 8 9-6.1 1.5-6.4 1.8-8 8-1.3-6.2-1.8-6.5-8-8 6.2-1.8 6.7-2.1 8-9Z" fill="#e7d6ff"/><circle fill="#ffe5be" cx="27" cy="8.4" r="1.35"/></svg><h1>Another <i>Azusa</i></h1></div>
+<a class="brand" href="https://azusaaa.com/" data-label="home">
+<img class="day-logo" src="/favicon/favicon-light-128.png" alt="" width="32" height="32">
+<img class="night-logo" src="/favicon/favicon-dark-128.png" alt="" width="32" height="32">
+<span>朝西的窗</span></a>
 <div class="bar">
-<div id="timebox"><i></i><span id="zone"></span><time id="clock">--:--</time></div>
-<button type="button" data-label="language" id="lang" lang="en">EN</button>
+<details id="languages">
+<summary id="lang" data-label="language"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h11M8.5 3v2m3.4 0c-1.1 5.2-4.5 9-8.7 10.8M5.4 8.5c1.2 2.8 3.4 5.1 6 6.6M12 21l4.6-11.2L21.2 21M13.6 17.6h6"/></svg><span id="current-lang"></span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+<div class="language-list">
+<button type="button" lang="zh-CN" data-locale="zh">简体中文<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke-width="2.4" d="m5 12.5 4.3 4.3L19.7 6.5"/></svg></button>
+<button type="button" lang="en" data-locale="en">English<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke-width="2.4" d="m5 12.5 4.3 4.3L19.7 6.5"/></svg></button>
+</div>
+</details>
+<button type="button" id="theme" data-label="switchDark" aria-label="切换到深色模式" aria-pressed="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v1.5M12 20.5V22M2 12h1.5M20.5 12H22M4.9 4.9 6 6m12 12 1.1 1.1M19.1 4.9 18 6M6 18l-1.1 1.1"/></svg></button>
 <button type="button" id="about" data-label="info" aria-label="关于小杏沙" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 16.4V11m0-3.7v.3" stroke-width="2.3"/></svg></button>
 </div>
 </header>
+<div id="heading">
+<h1><svg class="aw-mark" viewBox="0 0 60 44" aria-hidden="true"><path d="M11 36V11q0-4 4-4h26q4 0 4 4v25M6 36.5h44M27.5 8v27M12 21h15"/><path class="aw-blue" d="M35 16a6 6 0 1 0 6 9 7 7 0 0 1-6-9Zm15-6h7m-3.5-3.5v7"/><circle cx="20" cy="29" r="2.2"/></svg><span data-t="roomName">小杏沙的房间</span></h1>
+<div id="timebox"><i></i><span id="zone"></span><time id="clock">--:--</time></div>
+</div>
 <section id="player" aria-label="Another Azusa">
 <div id="view">
 <img id="poster" alt="杏沙的房间 · Another Azusa" width="1152" height="576" src="https://stats.azusaaa.com/room/still.webp" fetchpriority="high">
@@ -50,12 +71,9 @@
 </div>
 <button type="button" id="toggle" data-label="toggle" aria-label="显示或隐藏控制栏" ><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h.1m6.9 0h.1m6.9 0h.1" stroke-width="3.5"/></svg></button>
 <dialog id="notes" aria-labelledby="who">
-<div class="line"><h2 id="who"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" fill="none" aria-hidden="true"><path fill="#302441" d="M5 36V20C5-1 37-1 37 20v16z"/><path d="M5 36V19.5a16 16 0 0 1 29.5-8.6M37 23v13M2.5 36.5h37" stroke="#d3bdff" stroke-width="2.4" stroke-linecap="round"/><path d="M21.8 11a10.1 10.1 0 1 0 7.4 15.5A11.5 11.5 0 0 1 21.8 11Z" fill="#ffe1b8"/><path d="M34 8c1.6 6.9 1.9 7.2 8 9-6.1 1.5-6.4 1.8-8 8-1.3-6.2-1.8-6.5-8-8 6.2-1.8 6.7-2.1 8-9Z" fill="#e7d6ff"/><circle fill="#ffe5be" cx="27" cy="8.4" r="1.35"/></svg><span data-t="info">关于小杏沙</span></h2><button type="button" id="close-notes" data-label="close" aria-label="关闭" class="close"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
+<div class="line"><h2 id="who"><span data-t="info">关于小杏沙</span></h2><button type="button" id="close-notes" data-label="close" aria-label="关闭" class="close"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
 <div class="note"><p class="intro"><span data-t="about">这个名为朝雾杏沙的孩子，
-大概也是大千世界里的另一个我吧。</span></p>
-<p><span data-t="story">本来只是想装饰一下 GitHub 主页来着，
-结果给她搓了个房间出来（）</span></p><p><span data-t="aside">我要是连着几天打 osu!，她可能也会手痒。
-至于她现在在干嘛，我也得点进来才知道。</span></p></div>
+大概也是大千世界里的另一个我吧。</span></p></div>
 <details name="room-help"><summary><span data-t="controls">怎么逛</span></summary><p><span data-t="how">拖动画面换个角度，用滚轮或双指缩放，双击复位。点一下小窗就能交换两个视角。趁她听歌、看窗外或者睡觉的时候，可以试着戳戳她的脸。</span></p><small><span data-t="shortcuts">空格暂停动作 · 1–4 切换机位 · P 小窗 · R 复位 · F 全屏</span></small><small><span data-t="typingNote">她敲的代码是事先写好的，网页不会记录你的按键。</span></small></details>
 <details name="room-help"><summary><span data-t="routine">她的作息</span></summary><p><span data-t="privacy">小杏沙按北京时间作息。我前几天在 GitHub、Codeforces 和 osu!mania 上的公开活动，偶尔会影响她今天做什么。她几点睡、几点起，跟我在不在线没关系。</span></p></details>
 <details id="authors" name="room-help"><summary><span data-t="credit">署名与许可</span></summary>
@@ -115,6 +133,29 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
+Awai (navigation and colors)
+MIT License
+
+Copyright (c) 2023 onWidget
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
 
 —— ReadMe.txt ——
 
@@ -173,5 +214,5 @@ https://x.com/Sajiro_Ichikawa</pre></details></details>
 <button type="button" id="attribution" aria-haspopup="dialog"><span>さじ式ミク · 市川左次郎（さじ）</span><span> · </span><span>Hatsune Miku © CFM</span><span> · </span><span data-t="credit">署名与许可</span></button>
 </footer>
 </main>
-<script defer src="https://stats.azusaaa.com/room/assets/a5f1e86122e3ed84/viewer.js" integrity="sha256-6g+FH9nUEIi+ZdB/xIRj6hqUiA19bcmhbzMnPRDS37g=" crossorigin="anonymous"></script>
+<script defer src="https://stats.azusaaa.com/room/assets/8e756130ff052e1d/viewer.js" integrity="sha256-0LEf/YKZ+455UGTgsH20UPjkWCPgSCZtziuVg1xC46Y=" crossorigin="anonymous"></script>
 </body></html>
