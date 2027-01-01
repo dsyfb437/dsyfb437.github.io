@@ -1,0 +1,1 @@
+export{t as default}from"./Pagination.GLpyO2So.js";

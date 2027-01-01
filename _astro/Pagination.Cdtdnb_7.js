@@ -1,1 +1,0 @@
-export{t as default}from"./Pagination.BHUoAm-f.js";
